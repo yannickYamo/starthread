@@ -24,16 +24,16 @@
   "dependencies": {
     "h3-js": "^4.5.0",
     "maplibre-gl": "^6.14.0",
-    "postprocessing": "^6.39.5",
+    "postprocessing": "^6.39.6",
     "satellite.js": "^7.1.0",
-    "three": "^0.186.1"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.56.1",
     "@size-limit/file": "^14.2.0",
     "@types/node": "^26.6.5",
-    "@types/three": "^0.186.0",
+    "@types/three": "^0.187.0",
     "eslint": "^10.12.0",
     "eslint-config-prettier": "^10.1.8",
     "fast-check": "^4.10.2",
