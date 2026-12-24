@@ -1,0 +1,15 @@
+{
+  "id": "starlink-filed-2026-10",
+  "title": "Starlink shells as filed and authorized, October 2026",
+  "note": "What the operator asked for and the regulator granted, not what is flying. Plane counts and satellites per plane are the filing's; altitudes are as authorized at the date given. Every row carries its source and a confidence: published (in the cited grant), inferred (from an application or amendment, not checked against the final grant text).",
+  "shells": [
+    { "id": "gen1-1", "inclDeg": 53.0, "altKm": 550, "planes": 72, "perPlane": 22, "status": "authorized", "confidence": "published", "source": "FCC 21-48 (2021-04-27), Gen1 modification, shell 1" },
+    { "id": "gen1-2", "inclDeg": 53.2, "altKm": 540, "planes": 72, "perPlane": 22, "status": "authorized", "confidence": "published", "source": "FCC 21-48 (2021-04-27), Gen1 modification, shell 2" },
+    { "id": "gen1-3", "inclDeg": 70.0, "altKm": 570, "planes": 36, "perPlane": 20, "status": "authorized", "confidence": "published", "source": "FCC 21-48 (2021-04-27), Gen1 modification, shell 3" },
+    { "id": "gen1-4", "inclDeg": 97.6, "altKm": 560, "planes": 6, "perPlane": 58, "status": "authorized", "confidence": "published", "source": "FCC 21-48 (2021-04-27), Gen1 modification, shell 4" },
+    { "id": "gen1-5", "inclDeg": 97.6, "altKm": 560, "planes": 4, "perPlane": 43, "status": "authorized", "confidence": "published", "source": "FCC 21-48 (2021-04-27), Gen1 modification, shell 5" },
+    { "id": "gen2-53", "inclDeg": 53.0, "altKm": 525, "planes": 28, "perPlane": 120, "status": "authorized (part of 7,500)", "confidence": "inferred", "source": "SpaceX Gen2 amendment (2022), configuration as granted in part by FCC 22-91 (2022-12-01); 2026 relocation to 480 km per FCC DA 26-36 (2026-01-09)" },
+    { "id": "gen2-43", "inclDeg": 43.0, "altKm": 530, "planes": 28, "perPlane": 120, "status": "authorized (part of 7,500)", "confidence": "inferred", "source": "SpaceX Gen2 amendment (2022), configuration as granted in part by FCC 22-91; 2026 relocation to 485 km per FCC DA 26-36" },
+    { "id": "gen2-33", "inclDeg": 33.0, "altKm": 535, "planes": 28, "perPlane": 120, "status": "authorized (part of 7,500)", "confidence": "inferred", "source": "SpaceX Gen2 amendment (2022), configuration as granted in part by FCC 22-91; 2026 relocation to 475 km per FCC DA 26-36" }
+  ]
+}

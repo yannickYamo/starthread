@@ -1,0 +1,605 @@
+/* Warm lettering for places, sea green for quantities computed from the sky. */
+:root {
+  --rule: color-mix(in srgb, var(--paper) 21%, transparent);
+  --instrument: color-mix(in srgb, var(--space-deep) 95%, transparent);
+  --reading: var(--signal);
+}
+.panel {
+  border-color: var(--rule);
+  background: var(--instrument);
+  box-shadow: 0 6px 26px #03081945;
+}
+#find,
+#sheet,
+#hud .panel {
+  padding: clamp(16px, 2vw, 25px);
+  border-top: 2px solid var(--brass);
+  border-radius: 4px 4px 14px 14px;
+}
+#find {
+  width: min(428px, 100vw - 24px);
+  left: clamp(12px, 2vw, 32px);
+  bottom: max(clamp(12px, 2vw, 32px), env(safe-area-inset-bottom));
+}
+.mast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--brass);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+.mast > span {
+  margin-left: auto;
+  color: var(--paper-dim);
+  font-size: 12px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+#count-landing {
+  color: var(--reading);
+  font-variant-numeric: tabular-nums;
+}
+#find h1 {
+  margin: 20px 0 6px;
+  font-size: clamp(36px, 6vw, 56px);
+  text-wrap: balance;
+}
+#find label {
+  font:
+    16px/1.4 system-ui,
+    sans-serif;
+  color: var(--paper-dim);
+}
+.search-line {
+  position: relative;
+  margin-top: 16px;
+}
+.search-line svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--space);
+  pointer-events: none;
+}
+#q {
+  padding: 14px 8px 14px 44px;
+  background: var(--paper);
+  color: var(--space-deep);
+  border-color: transparent;
+  font-family: system-ui, sans-serif;
+  color-scheme: light;
+}
+#q::placeholder {
+  color: #505361;
+}
+#results {
+  gap: 0;
+  max-height: 30dvh;
+  overflow: auto;
+}
+#results button {
+  border-bottom-color: var(--rule);
+  border-radius: 0;
+}
+#results button:is(:focus-visible, :hover) {
+  background: #6fd6c81c;
+  color: var(--reading);
+}
+#locate {
+  padding: 8px 0;
+  background: transparent;
+  color: var(--reading);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#landing-row {
+  gap: 4px 12px;
+  justify-content: flex-start;
+  margin-top: 6px;
+}
+#landing-msg:not(:empty) {
+  display: block;
+  margin-block: 8px;
+  color: var(--thread-active);
+}
+#lookup-note {
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+#landing-foot {
+  margin: 14px 0 0;
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+  font-size: 12px;
+}
+#coverage-open,
+#why-open,
+#sheet .primary {
+  border: 0;
+  border-radius: 5px;
+  padding: 11px 14px;
+  background: var(--reading);
+  color: var(--space-deep);
+  cursor: pointer;
+  font-weight: 500;
+}
+/* One filled button per view: the search on the landing, Why? at a place, Run model in Coverage. */
+#coverage-open,
+#sheet #world-run {
+  background: transparent;
+  border: 1px solid var(--thread-active);
+  color: var(--thread-active);
+}
+#place-sky {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+#place-sky > div {
+  min-width: 0;
+  flex: 1 0 9em;
+  max-width: 100%;
+}
+#place-name {
+  color: var(--thread-active);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#place-verdict,
+#sheet #why-summary,
+#country-outcome {
+  font: 400 clamp(30px, 3vw, 42px)/1.08 var(--display);
+  text-wrap: balance;
+  letter-spacing: 0.01em;
+  margin: 4px 0;
+}
+#hud .panel {
+  max-height: 62dvh;
+  overflow: auto;
+  box-sizing: border-box;
+  max-width: min(100%, 540px);
+}
+#hud .panel:has(#place-sky:not([hidden])) {
+  width: min(100%, 540px);
+}
+#sheet {
+  scroll-padding: 12px;
+  overflow-wrap: anywhere;
+}
+#sheet-tabs [role='tab'] {
+  padding: 8px 2px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--space);
+}
+#sheet-tabs [aria-selected='true'][role='tab'] {
+  color: var(--space-deep);
+  background: var(--reading);
+}
+#sheet-close {
+  min-width: 36px;
+  min-height: 36px;
+  font-size: 24px;
+}
+#rungs {
+  margin: 14px 0;
+  gap: 6px;
+}
+.rung {
+  position: relative;
+  grid-template-columns: 2.5em 1fr auto;
+  align-items: center;
+  padding: 8px 4px 12px;
+  border-radius: 3px;
+  background: var(--space);
+  font-variant-numeric: tabular-nums;
+}
+.rung::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: var(--share, 0%);
+  height: 3px;
+  background: var(--reading);
+}
+.rung[data-rung='allocated']::after {
+  background: var(--thread-active);
+}
+.rung b {
+  color: var(--reading);
+}
+.rung .tag {
+  white-space: nowrap;
+}
+#country-outcome {
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+  color: var(--reading);
+  font-size: 29px;
+}
+#sheet #coverage-heading {
+  font: 400 34px/1 var(--display);
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+#country-status:empty {
+  display: none;
+}
+#country-status:not(:empty) {
+  flex: 1 0 100%;
+}
+@media (max-width: 1180px) {
+  #strip {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #right {
+    margin-left: auto;
+  }
+}
+@media (max-width: 820px) {
+  #strip > .panel:first-child {
+    flex: 1 0 100%;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+  #strip {
+    align-items: flex-start;
+  }
+  #age {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #right {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+  }
+  #right > button {
+    padding-inline: 8px;
+  }
+  #strip #help {
+    padding: 4px;
+  }
+  #strip #time {
+    padding: 4px 8px;
+  }
+  #time-label {
+    min-width: 5em;
+  }
+}
+@media (max-width: 600px) {
+  #find {
+    max-height: max(165px, 100dvh - 166px);
+  }
+  #sheet {
+    max-height: 68dvh;
+    box-sizing: border-box;
+    border-radius: 14px 14px 0 0;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  #find h1 {
+    margin: 12px 0 4px;
+  }
+  #strip #time button {
+    min-height: 30px;
+  }
+  #hud .panel {
+    max-height: max(170px, 100dvh - 204px);
+  }
+  #sheet select,
+  #sheet input:not([type='checkbox']) {
+    font-size: 16px;
+  }
+  .mast {
+    gap: 5px;
+    letter-spacing: 0.04em;
+  }
+  #landing-row .small {
+    display: none;
+  }
+  #sheet-tabs .tabs {
+    gap: 3px;
+  }
+  #sheet-tabs [role='tab'] {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .mast > span {
+    max-width: 8em;
+    text-align: right;
+  }
+  #right > button {
+    font-size: 12px;
+    padding-inline: 5px;
+  }
+  .rung {
+    font-size: 12px;
+    gap: 5px;
+  }
+}
+#place-sky:not([hidden]) ~ #copy {
+  font: 500 15px/1.4 var(--mono);
+  color: var(--thread-active);
+}
+.world-tool {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 14px;
+}
+.world-tool summary,
+#slot-history summary {
+  cursor: pointer;
+  color: var(--signal);
+  padding-block: 9px;
+}
+#world-key .ramp {
+  background: linear-gradient(to right, #667786 0 2%, #9186bb 2%, #47dfc1);
+}
+#world-status {
+  color: var(--thread-active);
+  margin-top: 6px;
+}
+#world-clear {
+  border: 1px solid var(--rule);
+  background: transparent;
+  padding: 8px;
+  cursor: pointer;
+}
+#traffic-mix {
+  text-transform: capitalize;
+  line-height: 1.6;
+}
+#country-study > * + *,
+.world-tool > * + *,
+#world-key > * + * {
+  margin-top: 10px;
+}
+#world-summary {
+  display: block;
+  font: 500 19px/1.35 system-ui;
+  color: var(--reading);
+}
+#country-progress {
+  width: 100%;
+  height: 6px;
+  accent-color: var(--signal);
+}
+#country-study:has(#country-output:not([hidden])) #country-intro,
+#pane-mission:has(#country-output:not([hidden])) #mission-empty {
+  display: none;
+}
+#country-breakdown .bar {
+  display: flex;
+  height: 7px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 12px 0 7px;
+}
+#country-breakdown .area-counts {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-variant-numeric: tabular-nums;
+}
+#country-breakdown span:nth-child(1) {
+  --area: var(--signal);
+}
+#country-breakdown span:nth-child(2) {
+  --area: var(--brass);
+}
+#country-breakdown span:nth-child(3) {
+  --area: var(--campfire);
+}
+#country-breakdown .bar span,
+#country-breakdown .area-counts span::before {
+  background: var(--area);
+}
+#country-breakdown .area-counts span::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 5px;
+  border-radius: 50%;
+}
+#country-explain {
+  margin: 12px 0 5px;
+  line-height: 1.5;
+}
+#country-output .country-results {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  row-gap: 8px;
+}
+#country-results dd {
+  text-align: right;
+}
+#hud .panel:has(#place-sky:not([hidden])) {
+  max-height: none;
+  height: min(540px, 100dvh - 96px);
+}
+#world-status {
+  min-height: 2.8em;
+}
+#sheet-tabs .tabs:has(#tab-fleet[hidden]) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#more-views {
+  background: transparent;
+  color: var(--signal);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 6px;
+  cursor: pointer;
+}
+.coverage-mode #more-views {
+  display: none;
+}
+#sheet button,
+#hud button,
+#sheet summary,
+#sheet select {
+  min-height: 36px;
+}
+@media (max-width: 600px) {
+  /* A fixed height, so a finished run fills the sheet without moving the map above it. */
+  .coverage-mode #sheet {
+    height: 42dvh;
+    max-height: 42dvh;
+  }
+}
+
+/* Keep satellite identity, demand and forecast in stable rows as workers reply. */
+#place-sky {
+  flex-wrap: nowrap;
+}
+#copy {
+  min-height: 1.4em;
+}
+#local-results.no-local,
+body:has(#leo-note:not([hidden])) #local-results {
+  min-height: 0;
+}
+#skip,
+#another {
+  inline-size: 16ch;
+  white-space: nowrap;
+}
+#map-credits.maplibregl-ctrl-attrib {
+  position: fixed;
+  z-index: 13;
+  right: 0;
+  bottom: env(safe-area-inset-bottom, 0px);
+  margin: 0;
+  max-width: 100vw;
+  box-sizing: border-box;
+  color: #102034;
+  background: #f5f1e6;
+  font:
+    12px/1.4 system-ui,
+    sans-serif;
+  padding: 4px 8px;
+  pointer-events: auto;
+}
+#map-credits a {
+  color: inherit;
+  text-decoration: underline;
+}
+@media (max-width: 820px) {
+  #hud {
+    bottom: calc(48px + env(safe-area-inset-bottom, 0px));
+  }
+  #hud .panel:has(#place-sky:not([hidden])) {
+    height: min(520px, 100dvh - 206px - env(safe-area-inset-bottom, 0px));
+  }
+  #chips {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #chips button {
+    padding: 3px;
+    font-size: 12px;
+  }
+  #skip,
+  #another {
+    inline-size: clamp(92px, 27vw, 115px);
+    padding-inline: 3px;
+  }
+}
+
+/* The place card: one verdict, then the three answers in fixed rows so worker replies never move them. */
+#place-verdict {
+  font-size: clamp(24px, 2.2vw, 30px);
+  min-height: 1.1em;
+}
+#answers {
+  margin: 0;
+  border-block: 1px solid var(--rule);
+}
+#answers > div {
+  display: grid;
+  grid-template-columns: 9ch minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 9px;
+  line-height: 1.45;
+}
+#answers > div + div {
+  border-top: 1px solid var(--rule);
+}
+#answers dt {
+  color: var(--brass);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding-top: 1px;
+}
+#answers dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+#answers b,
+#place-count {
+  font-weight: 500;
+  color: var(--reading);
+}
+#cell-strip dd {
+  min-height: 4.35em;
+}
+#cell-outcome:not(:empty),
+#cell-source {
+  display: block;
+}
+#cell-outcome {
+  color: var(--thread-active);
+}
+#cell-source {
+  font-size: 12px;
+}
+#forecast {
+  white-space: pre-line;
+  min-height: 2.9em;
+}
+#place-sky:not([hidden]) ~ #copy {
+  margin-top: 10px;
+}
+body:has(#leo-note:not([hidden])) :is(#local-results, #place-verdict) {
+  display: none;
+}
+body:has(#leo-note:not([hidden])) #hud .panel {
+  height: auto;
+}
+@media (max-width: 600px) {
+  #small,
+  #thread-legend,
+  #readouts > span:not(#slotrow) {
+    display: none;
+  }
+  #answers > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  #cell-strip dd {
+    min-height: 5.8em;
+  }
+  #forecast {
+    min-height: 4.35em;
+  }
+}
+#time-scrub {
+  block-size: 24px;
+}
+@media (max-width: 600px) {
+  #constellation {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "about": "Synthetic Natural Earth-like features for test_countries.py; rings are (lon, lat) in shapefile winding (outer clockwise, holes counter-clockwise). Not real places.",
+ "features": [
+  {"ISO_A3": "SQR", "ADM0_A3": "SQR", "ADMIN": "Square with a hole",
+   "rings": [[[36.0, -1.0], [36.0, 0.0], [37.0, 0.0], [37.0, -1.0], [36.0, -1.0]],
+             [[36.3, -0.7], [36.7, -0.7], [36.7, -0.3], [36.3, -0.3], [36.3, -0.7]]]},
+  {"ISO_A3": "-99", "ADM0_A3": "TNY", "ADMIN": "Tiny island",
+   "rings": [[[40.495, 2.495], [40.495, 2.505], [40.505, 2.505], [40.505, 2.495], [40.495, 2.495]]]},
+  {"ISO_A3": "OTH", "ADM0_A3": "SQR", "ADMIN": "Decoy whose ADM0_A3 is SQR but ISO_A3 is not",
+   "rings": [[[10.0, 10.0], [10.0, 10.5], [10.5, 10.5], [10.5, 10.0], [10.0, 10.0]]]}
+ ]
+}

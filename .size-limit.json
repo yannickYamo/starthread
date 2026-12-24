@@ -1,0 +1,56 @@
+[
+  {
+    "name": "World population estimates (all lazy shards and overview)",
+    "path": "dist/data/world/*.json",
+    "limit": "3.2 MB",
+    "gzip": true
+  },
+  {
+    "name": "critical path (app + three + engine)",
+    "path": ["dist/assets/index-*.js", "dist/assets/index-*.css", "dist/assets/three-*.js", "dist/assets/engine-*.js"],
+    "limit": "600 kB",
+    "gzip": true
+  },
+  {
+    "name": "workers (orbital + network)",
+    "path": ["dist/assets/worker-*.js", "dist/assets/country-worker-*.js", "dist/assets/ladder-worker-*.js"],
+    "limit": "40 kB",
+    "gzip": true
+  },
+  {
+    "name": "Local forecast (lazy)",
+    "path": "dist/assets/forecast-worker-*.js",
+    "limit": "85 kB",
+    "gzip": true
+  },
+  {
+    "name": "maplibre (lazy)",
+    "path": "dist/assets/maplibre-*.js",
+    "limit": "300 kB",
+    "gzip": true
+  },
+  {
+    "name": "fleet artifact",
+    "path": "dist/data/fleet.bin",
+    "limit": "350 kB",
+    "gzip": true
+  },
+  {
+    "name": "regional demand files",
+    "path": "dist/data/regions/*.json",
+    "limit": "400 kB",
+    "gzip": true
+  },
+  {
+    "name": "rain fade grid (lazy, rainy runs only)",
+    "path": "dist/data/rain-ku.bin",
+    "limit": "140 kB",
+    "gzip": true
+  },
+  {
+    "name": "town-scale population, all countries (lazy, close views only)",
+    "path": "dist/data/countries/*.towns.bin",
+    "limit": "3.2 MB",
+    "gzip": true
+  }
+]

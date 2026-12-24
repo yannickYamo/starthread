@@ -1,0 +1,5 @@
+/* Preserve cascade order. Compact layouts override the shared scene and sheet controls. */
+@import './scene.css';
+@import './sheet.css';
+@import './controls.css';
+@import './guide.css';

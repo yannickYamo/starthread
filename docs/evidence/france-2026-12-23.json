@@ -1,0 +1,73 @@
+{
+  "fleetSha256": "d5e031d38ddcc739bea1f36bd28990a8b7d0964bc769fcfe24bec1866794d56e",
+  "originalFleet": true,
+  "utc": "2026-12-23T20:53:25.500Z",
+  "shared": {
+    "neighbours": true,
+    "geography": {
+      "mainland": {
+        "areas": 2281,
+        "full": 0,
+        "partial": 18,
+        "demandMbps": 2563185.313483854,
+        "servedMbps": 140231.13591223955
+      },
+      "corsica": {
+        "areas": 34,
+        "full": 0,
+        "partial": 0,
+        "demandMbps": 12447.156908342906,
+        "servedMbps": 0
+      },
+      "overseas": {
+        "areas": 114,
+        "full": 86,
+        "partial": 1,
+        "demandMbps": 49367.89608712596,
+        "servedMbps": 12041.675896277986
+      }
+    },
+    "demandMbps": 2625000.3664793223,
+    "capacityUsedMbps": 152272.81180851755,
+    "servedFraction": 0.05800868211410859,
+    "candidateCells": 2429,
+    "eligibleCells": 2429,
+    "full": 86,
+    "partial": 19,
+    "none": 2324
+  },
+  "alone": {
+    "neighbours": false,
+    "geography": {
+      "mainland": {
+        "areas": 2281,
+        "full": 231,
+        "partial": 229,
+        "demandMbps": 2563185.313483854,
+        "servedMbps": 1143081.0336052303
+      },
+      "corsica": {
+        "areas": 34,
+        "full": 2,
+        "partial": 0,
+        "demandMbps": 12447.156908342906,
+        "servedMbps": 4997.2251535533
+      },
+      "overseas": {
+        "areas": 114,
+        "full": 100,
+        "partial": 1,
+        "demandMbps": 49367.89608712596,
+        "servedMbps": 24030.13939428721
+      }
+    },
+    "demandMbps": 2625000.3664793223,
+    "capacityUsedMbps": 1172108.39815307,
+    "servedFraction": 0.44651742267187333,
+    "candidateCells": 2429,
+    "eligibleCells": 2429,
+    "full": 333,
+    "partial": 230,
+    "none": 1866
+  }
+}

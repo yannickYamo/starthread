@@ -1,0 +1,12 @@
+11||E900001|SESLIC2023010100001|SES|ATPN||GRA|||Jan  1 2023 12:00:00:000AM||Jun  1 2024 12:00:00:000AM|||||Jun  1 2039 12:00:00:000AM||||||||LIC||||||||||FES|||||Applicant seeks authority for its Testville, KS gateway earth station|1001||||||||||||||||||||||||||||||^|
+12||E900001|SESMOD2025030100002|SES|AFPN|||||Mar  1 2025 12:00:00:000AM|||||||||||||||MOD||||||||||FES|||||Licensee seeks to modify | its Testville gateway|1001||||||||||||||||||||||||||||||^|
+13|||SESSTA2024050100003|SES|ATPN||GRA|||May  1 2024 12:00:00:000AM||May 10 2024 12:00:00:000AM|||||Jul  9 2024 12:00:00:000AM||||||||STA||||||||||FES|||||E900001 - SpaceX Services seeks 60-day STA
+for the Testville site|1001||||||||||||||||||||||||||||||^|
+14||E900002|SESLIC2025020100004|SES|AFPN|||||Feb  1 2025 12:00:00:000AM|||||||||||||||LIC||||||||||FES|||||Applicant seeks authority for its Southtown gateway earth station to use Ka-band frequencies.|1002||||||||||||||||||||||||||||||^|
+15||E900005|SESLIC2024010100005|SES|ATPN||WTD|||Jan  1 2024 12:00:00:000AM|||||||||||||||LIC||||||||||FES|||||Applicant seeks authority for its Gone, NV gateway earth station|1003||||||||||||||||||||||||||||||^|
+16||E900003|SESSTA2025120100006|SES|ATPN||GRA|||Dec  1 2025 12:00:00:000AM||Dec 10 2025 12:00:00:000AM|||||||||||||STA||||||||||FES|||||SpaceX Services seeks Ka & E STA for earth station.|1001||||||||||||||||||||||||||||||^|
+17||E900004|SESLIC2025110100007|SES|AFP|||||Nov  1 2025 12:00:00:000AM|||||||||||||||LIC||||||||||FES|||||Applicant seeks authority for an earth station near Elsewhere|1001||||||||||||||||||||||||||||||^|
+18||E900008|SESLIC2023010100008|SES|ATPN||GRA|||Jan  1 2023 12:00:00:000AM||Jun  1 2023 12:00:00:000AM|||||Jun  1 2038 12:00:00:000AM||||||||LIC||||||||||FES|||||Unrelated company gateway|1004||||||||||||||||||||||||||||||^|
+19||E900009|SESLIC2022010100009|SES|ATPN||GRA|||Jan  1 2022 12:00:00:000AM||Jan  1 2023 12:00:00:000AM|||||Jan  1 2038 12:00:00:000AM||||||||LIC||||||||||FES|||||Applicant seeks blanket authority to operate fixed gateway earth stations throughout CONUS|1005||||||||||||||||||||||||||||||^|
+20||E900006|SESLIC2025060100010|SES|AFPN|||||Jun  1 2025 12:00:00:000AM|||||||||||||||LIC||||||||||FES|||||Applicant seeks authority for its Testville North gateway earth station|1001||||||||||||||||||||||||||||||^|
+21|||SATLOA2020052000055|SAT|ATPN||GRA||||||||||||||||||LOA|||||||||||||||Space station|1005||||||||||||||||||||||||||||||^|

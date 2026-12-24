@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+raw/
+# internal research stays out of the public repo
+research_notes/
+reports/
+docs/archive/
+.DS_Store
+
+# playwright
+test-results/
+playwright-report/
+
+# Local runs and credentials
+.tmp-analysis/
+.env
+.env.*
+!.env.example
+*.pem
+*.key

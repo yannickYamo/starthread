@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "builtAt": "2026-10-27T16:55:28+00:00",
+  "source": "ITU-R P.618-13 rain attenuation (P.837 rainfall rate, P.838 coefficients, P.839 rain height), computed with itur 0.4.0 (MIT)",
+  "freqGHz": 11.7,
+  "polarisationTiltDeg": 45,
+  "lat0": -70,
+  "lon0": -180,
+  "stepDeg": 1.0,
+  "rows": 150,
+  "cols": 360,
+  "pPercent": [
+    0.1,
+    0.01
+  ],
+  "elevationsDeg": [
+    25,
+    40,
+    60,
+    90
+  ],
+  "dbPerStep": 0.25,
+  "layout": "uint8 [p][elevation][row south\u2192north][col west\u2192east], cell centres at lat0 + (row + 0.5) step"
+}

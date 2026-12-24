@@ -1,0 +1,1395 @@
+{
+ "naturalEarth": "5.1.1",
+ "lights": "NASA Black Marble 2016",
+ "countries": {
+  "IDN": [
+   "Indonesia",
+   2019,
+   270625568
+  ],
+  "MYS": [
+   "Malaysia",
+   2019,
+   31949777
+  ],
+  "CHL": [
+   "Chile",
+   2019,
+   18952038
+  ],
+  "BOL": [
+   "Bolivia",
+   2019,
+   11513100
+  ],
+  "PER": [
+   "Peru",
+   2019,
+   32510453
+  ],
+  "ARG": [
+   "Argentina",
+   2019,
+   44938712
+  ],
+  "ESB": [
+   "Dhekelia Sovereign Base Area",
+   2013,
+   7850
+  ],
+  "CYP": [
+   "Cyprus",
+   2019,
+   1198575
+  ],
+  "IND": [
+   "India",
+   2019,
+   1366417754
+  ],
+  "CHN": [
+   "China",
+   2019,
+   1397715000
+  ],
+  "ISR": [
+   "Israel",
+   2019,
+   9053300
+  ],
+  "PSX": [
+   "Palestine",
+   2019,
+   4685306
+  ],
+  "LBN": [
+   "Lebanon",
+   2019,
+   6855713
+  ],
+  "ETH": [
+   "Ethiopia",
+   2019,
+   112078730
+  ],
+  "SDS": [
+   "South Sudan",
+   2019,
+   11062113
+  ],
+  "SOM": [
+   "Somalia",
+   2019,
+   10192317
+  ],
+  "KEN": [
+   "Kenya",
+   2019,
+   52573973
+  ],
+  "MWI": [
+   "Malawi",
+   2019,
+   18628747
+  ],
+  "TZA": [
+   "United Republic of Tanzania",
+   2019,
+   58005463
+  ],
+  "SYR": [
+   "Syria",
+   2019,
+   17070135
+  ],
+  "SOL": [
+   "Somaliland",
+   2014,
+   5096159
+  ],
+  "FRA": [
+   "France",
+   2019,
+   67059887
+  ],
+  "SUR": [
+   "Suriname",
+   2019,
+   581363
+  ],
+  "GUY": [
+   "Guyana",
+   2019,
+   782766
+  ],
+  "KOR": [
+   "South Korea",
+   2019,
+   51709098
+  ],
+  "PRK": [
+   "North Korea",
+   2019,
+   25666161
+  ],
+  "MAR": [
+   "Morocco",
+   2019,
+   36471769
+  ],
+  "SAH": [
+   "Western Sahara",
+   2017,
+   603253
+  ],
+  "CRI": [
+   "Costa Rica",
+   2019,
+   5047561
+  ],
+  "NIC": [
+   "Nicaragua",
+   2019,
+   6545502
+  ],
+  "COG": [
+   "Republic of the Congo",
+   2019,
+   5380508
+  ],
+  "COD": [
+   "Democratic Republic of the Congo",
+   2019,
+   86790567
+  ],
+  "BTN": [
+   "Bhutan",
+   2019,
+   763092
+  ],
+  "UKR": [
+   "Ukraine",
+   2019,
+   44385155
+  ],
+  "BLR": [
+   "Belarus",
+   2019,
+   9466856
+  ],
+  "NAM": [
+   "Namibia",
+   2019,
+   2494530
+  ],
+  "ZAF": [
+   "South Africa",
+   2019,
+   58558270
+  ],
+  "MAF": [
+   "Saint Martin",
+   2019,
+   38002
+  ],
+  "SXM": [
+   "Sint Maarten",
+   2019,
+   40733
+  ],
+  "OMN": [
+   "Oman",
+   2019,
+   4974986
+  ],
+  "UZB": [
+   "Uzbekistan",
+   2019,
+   33580650
+  ],
+  "KAZ": [
+   "Kazakhstan",
+   2019,
+   18513930
+  ],
+  "TJK": [
+   "Tajikistan",
+   2019,
+   9321018
+  ],
+  "LTU": [
+   "Lithuania",
+   2019,
+   2786844
+  ],
+  "BRA": [
+   "Brazil",
+   2019,
+   211049527
+  ],
+  "URY": [
+   "Uruguay",
+   2019,
+   3461734
+  ],
+  "MNG": [
+   "Mongolia",
+   2019,
+   3225167
+  ],
+  "RUS": [
+   "Russia",
+   2019,
+   144373535
+  ],
+  "CZE": [
+   "Czechia",
+   2019,
+   10669709
+  ],
+  "DEU": [
+   "Germany",
+   2019,
+   83132799
+  ],
+  "EST": [
+   "Estonia",
+   2019,
+   1326590
+  ],
+  "LVA": [
+   "Latvia",
+   2019,
+   1912789
+  ],
+  "NOR": [
+   "Norway",
+   2019,
+   5347896
+  ],
+  "SWE": [
+   "Sweden",
+   2019,
+   10285453
+  ],
+  "FIN": [
+   "Finland",
+   2019,
+   5520314
+  ],
+  "VNM": [
+   "Vietnam",
+   2019,
+   96462106
+  ],
+  "KHM": [
+   "Cambodia",
+   2019,
+   16486542
+  ],
+  "LUX": [
+   "Luxembourg",
+   2019,
+   619896
+  ],
+  "ARE": [
+   "United Arab Emirates",
+   2019,
+   9770529
+  ],
+  "BEL": [
+   "Belgium",
+   2019,
+   11484055
+  ],
+  "GEO": [
+   "Georgia",
+   2019,
+   3720382
+  ],
+  "MKD": [
+   "North Macedonia",
+   2019,
+   2083459
+  ],
+  "ALB": [
+   "Albania",
+   2019,
+   2854191
+  ],
+  "AZE": [
+   "Azerbaijan",
+   2019,
+   10023318
+  ],
+  "KOS": [
+   "Kosovo",
+   2019,
+   1794248
+  ],
+  "TUR": [
+   "Turkey",
+   2019,
+   83429615
+  ],
+  "ESP": [
+   "Spain",
+   2019,
+   47076781
+  ],
+  "LAO": [
+   "Laos",
+   2019,
+   7169455
+  ],
+  "KGZ": [
+   "Kyrgyzstan",
+   2019,
+   6456900
+  ],
+  "ARM": [
+   "Armenia",
+   2019,
+   2957731
+  ],
+  "DNK": [
+   "Denmark",
+   2019,
+   5818553
+  ],
+  "LBY": [
+   "Libya",
+   2019,
+   6777452
+  ],
+  "TUN": [
+   "Tunisia",
+   2019,
+   11694719
+  ],
+  "ROU": [
+   "Romania",
+   2019,
+   19356544
+  ],
+  "HUN": [
+   "Hungary",
+   2019,
+   9769949
+  ],
+  "SVK": [
+   "Slovakia",
+   2019,
+   5454073
+  ],
+  "POL": [
+   "Poland",
+   2019,
+   37970874
+  ],
+  "IRL": [
+   "Ireland",
+   2019,
+   4941444
+  ],
+  "GBR": [
+   "United Kingdom",
+   2019,
+   66834405
+  ],
+  "GRC": [
+   "Greece",
+   2019,
+   10716322
+  ],
+  "ZMB": [
+   "Zambia",
+   2019,
+   17861030
+  ],
+  "SLE": [
+   "Sierra Leone",
+   2019,
+   7813215
+  ],
+  "GIN": [
+   "Guinea",
+   2019,
+   12771246
+  ],
+  "LBR": [
+   "Liberia",
+   2019,
+   4937374
+  ],
+  "CAF": [
+   "Central African Republic",
+   2019,
+   4745185
+  ],
+  "SDN": [
+   "Sudan",
+   2019,
+   42813238
+  ],
+  "DJI": [
+   "Djibouti",
+   2019,
+   973560
+  ],
+  "ERI": [
+   "Eritrea",
+   2020,
+   6081196
+  ],
+  "AUT": [
+   "Austria",
+   2019,
+   8877067
+  ],
+  "IRQ": [
+   "Iraq",
+   2019,
+   39309783
+  ],
+  "ITA": [
+   "Italy",
+   2019,
+   60297396
+  ],
+  "CHE": [
+   "Switzerland",
+   2019,
+   8574832
+  ],
+  "IRN": [
+   "Iran",
+   2019,
+   82913906
+  ],
+  "NLD": [
+   "Netherlands",
+   2019,
+   17332850
+  ],
+  "LIE": [
+   "Liechtenstein",
+   2019,
+   38019
+  ],
+  "CIV": [
+   "Ivory Coast",
+   2019,
+   25716544
+  ],
+  "SRB": [
+   "Republic of Serbia",
+   2019,
+   6944975
+  ],
+  "MLI": [
+   "Mali",
+   2019,
+   19658031
+  ],
+  "SEN": [
+   "Senegal",
+   2019,
+   16296364
+  ],
+  "NGA": [
+   "Nigeria",
+   2019,
+   200963599
+  ],
+  "BEN": [
+   "Benin",
+   2019,
+   11801151
+  ],
+  "AGO": [
+   "Angola",
+   2019,
+   31825295
+  ],
+  "HRV": [
+   "Croatia",
+   2019,
+   4067500
+  ],
+  "SVN": [
+   "Slovenia",
+   2019,
+   2087946
+  ],
+  "QAT": [
+   "Qatar",
+   2019,
+   2832067
+  ],
+  "SAU": [
+   "Saudi Arabia",
+   2019,
+   34268528
+  ],
+  "BWA": [
+   "Botswana",
+   2019,
+   2303697
+  ],
+  "ZWE": [
+   "Zimbabwe",
+   2019,
+   14645468
+  ],
+  "PAK": [
+   "Pakistan",
+   2019,
+   216565318
+  ],
+  "BGR": [
+   "Bulgaria",
+   2019,
+   6975761
+  ],
+  "THA": [
+   "Thailand",
+   2019,
+   69625582
+  ],
+  "SMR": [
+   "San Marino",
+   2019,
+   33860
+  ],
+  "HTI": [
+   "Haiti",
+   2019,
+   11263077
+  ],
+  "DOM": [
+   "Dominican Republic",
+   2019,
+   10738958
+  ],
+  "TCD": [
+   "Chad",
+   2019,
+   15946876
+  ],
+  "KWT": [
+   "Kuwait",
+   2019,
+   4207083
+  ],
+  "SLV": [
+   "El Salvador",
+   2019,
+   6453553
+  ],
+  "GTM": [
+   "Guatemala",
+   2019,
+   16604026
+  ],
+  "TLS": [
+   "East Timor",
+   2019,
+   1293119
+  ],
+  "BRN": [
+   "Brunei",
+   2019,
+   433285
+  ],
+  "MCO": [
+   "Monaco",
+   2019,
+   38964
+  ],
+  "DZA": [
+   "Algeria",
+   2019,
+   43053054
+  ],
+  "MOZ": [
+   "Mozambique",
+   2019,
+   30366036
+  ],
+  "SWZ": [
+   "eSwatini",
+   2019,
+   1148130
+  ],
+  "BDI": [
+   "Burundi",
+   2019,
+   11530580
+  ],
+  "RWA": [
+   "Rwanda",
+   2019,
+   12626950
+  ],
+  "MMR": [
+   "Myanmar",
+   2019,
+   54045420
+  ],
+  "BGD": [
+   "Bangladesh",
+   2019,
+   163046161
+  ],
+  "AND": [
+   "Andorra",
+   2019,
+   77142
+  ],
+  "AFG": [
+   "Afghanistan",
+   2019,
+   38041754
+  ],
+  "MNE": [
+   "Montenegro",
+   2019,
+   622137
+  ],
+  "BIH": [
+   "Bosnia and Herzegovina",
+   2019,
+   3301000
+  ],
+  "UGA": [
+   "Uganda",
+   2019,
+   44269594
+  ],
+  "USG": [
+   "US Naval Base Guantanamo Bay",
+   2018,
+   6000
+  ],
+  "CUB": [
+   "Cuba",
+   2019,
+   11333483
+  ],
+  "HND": [
+   "Honduras",
+   2019,
+   9746117
+  ],
+  "ECU": [
+   "Ecuador",
+   2019,
+   17373662
+  ],
+  "COL": [
+   "Colombia",
+   2019,
+   50339443
+  ],
+  "PRY": [
+   "Paraguay",
+   2019,
+   7044636
+  ],
+  "BRI": [
+   "Brazilian Island",
+   2019,
+   0
+  ],
+  "PRT": [
+   "Portugal",
+   2019,
+   10269417
+  ],
+  "MDA": [
+   "Moldova",
+   2019,
+   2657637
+  ],
+  "TKM": [
+   "Turkmenistan",
+   2019,
+   5942089
+  ],
+  "JOR": [
+   "Jordan",
+   2019,
+   10101694
+  ],
+  "NPL": [
+   "Nepal",
+   2019,
+   28608710
+  ],
+  "LSO": [
+   "Lesotho",
+   2019,
+   2125268
+  ],
+  "CMR": [
+   "Cameroon",
+   2019,
+   25876380
+  ],
+  "GAB": [
+   "Gabon",
+   2019,
+   2172579
+  ],
+  "NER": [
+   "Niger",
+   2019,
+   23310715
+  ],
+  "BFA": [
+   "Burkina Faso",
+   2019,
+   20321378
+  ],
+  "TGO": [
+   "Togo",
+   2019,
+   8082366
+  ],
+  "GHA": [
+   "Ghana",
+   2019,
+   30417856
+  ],
+  "GNB": [
+   "Guinea-Bissau",
+   2019,
+   1920922
+  ],
+  "GIB": [
+   "Gibraltar",
+   2019,
+   33701
+  ],
+  "USA": [
+   "United States of America",
+   2019,
+   328239523
+  ],
+  "CAN": [
+   "Canada",
+   2019,
+   37589262
+  ],
+  "MEX": [
+   "Mexico",
+   2019,
+   127575529
+  ],
+  "BLZ": [
+   "Belize",
+   2019,
+   390353
+  ],
+  "PAN": [
+   "Panama",
+   2019,
+   4246439
+  ],
+  "VEN": [
+   "Venezuela",
+   2019,
+   28515829
+  ],
+  "PNG": [
+   "Papua New Guinea",
+   2019,
+   8776109
+  ],
+  "EGY": [
+   "Egypt",
+   2019,
+   100388073
+  ],
+  "YEM": [
+   "Yemen",
+   2019,
+   29161922
+  ],
+  "MRT": [
+   "Mauritania",
+   2019,
+   4525696
+  ],
+  "GNQ": [
+   "Equatorial Guinea",
+   2019,
+   1355986
+  ],
+  "GMB": [
+   "Gambia",
+   2019,
+   2347706
+  ],
+  "HKG": [
+   "Hong Kong S.A.R.",
+   2019,
+   7507400
+  ],
+  "VAT": [
+   "Vatican",
+   2019,
+   825
+  ],
+  "CYN": [
+   "Northern Cyprus",
+   2017,
+   326000
+  ],
+  "CNM": [
+   "Cyprus No Mans Area",
+   2019,
+   10000
+  ],
+  "KAS": [
+   "Siachen Glacier",
+   2013,
+   6000
+  ],
+  "KAB": [
+   "Baykonur Cosmodrome",
+   2009,
+   36175
+  ],
+  "WSB": [
+   "Akrotiri Sovereign Base Area",
+   2017,
+   7850
+  ],
+  "SPI": [
+   "Southern Patagonian Ice Field",
+   2019,
+   0
+  ],
+  "BRT": [
+   "Bir Tawil",
+   2019,
+   0
+  ],
+  "AUS": [
+   "Australia",
+   2019,
+   25364307
+  ],
+  "GRL": [
+   "Greenland",
+   2019,
+   56225
+  ],
+  "FJI": [
+   "Fiji",
+   2019,
+   889953
+  ],
+  "NZL": [
+   "New Zealand",
+   2019,
+   4917000
+  ],
+  "NCL": [
+   "New Caledonia",
+   2019,
+   287800
+  ],
+  "MDG": [
+   "Madagascar",
+   2019,
+   26969307
+  ],
+  "PHL": [
+   "Philippines",
+   2019,
+   108116615
+  ],
+  "LKA": [
+   "Sri Lanka",
+   2019,
+   21803000
+  ],
+  "CUW": [
+   "Cura\u00e7ao",
+   2019,
+   157538
+  ],
+  "ABW": [
+   "Aruba",
+   2019,
+   106314
+  ],
+  "BHS": [
+   "The Bahamas",
+   2019,
+   389482
+  ],
+  "TCA": [
+   "Turks and Caicos Islands",
+   2019,
+   38191
+  ],
+  "TWN": [
+   "Taiwan",
+   2020,
+   23568378
+  ],
+  "JPN": [
+   "Japan",
+   2019,
+   126264931
+  ],
+  "SPM": [
+   "Saint Pierre and Miquelon",
+   2017,
+   5997
+  ],
+  "ISL": [
+   "Iceland",
+   2019,
+   361313
+  ],
+  "PCN": [
+   "Pitcairn Islands",
+   2016,
+   54
+  ],
+  "PYF": [
+   "French Polynesia",
+   2019,
+   279287
+  ],
+  "ATF": [
+   "French Southern and Antarctic Lands",
+   2017,
+   140
+  ],
+  "SYC": [
+   "Seychelles",
+   2019,
+   97625
+  ],
+  "KIR": [
+   "Kiribati",
+   2019,
+   117606
+  ],
+  "MHL": [
+   "Marshall Islands",
+   2019,
+   58791
+  ],
+  "TTO": [
+   "Trinidad and Tobago",
+   2019,
+   1394973
+  ],
+  "GRD": [
+   "Grenada",
+   2019,
+   112003
+  ],
+  "VCT": [
+   "Saint Vincent and the Grenadines",
+   2019,
+   110589
+  ],
+  "BRB": [
+   "Barbados",
+   2019,
+   287025
+  ],
+  "LCA": [
+   "Saint Lucia",
+   2019,
+   182790
+  ],
+  "DMA": [
+   "Dominica",
+   2019,
+   71808
+  ],
+  "UMI": [
+   "United States Minor Outlying Islands",
+   2017,
+   300
+  ],
+  "MSR": [
+   "Montserrat",
+   2019,
+   4649
+  ],
+  "ATG": [
+   "Antigua and Barbuda",
+   2019,
+   97118
+  ],
+  "KNA": [
+   "Saint Kitts and Nevis",
+   2019,
+   52834
+  ],
+  "VIR": [
+   "United States Virgin Islands",
+   2019,
+   106631
+  ],
+  "BLM": [
+   "Saint Barthelemy",
+   2017,
+   9961
+  ],
+  "PRI": [
+   "Puerto Rico",
+   2019,
+   3193694
+  ],
+  "AIA": [
+   "Anguilla",
+   2018,
+   14731
+  ],
+  "VGB": [
+   "British Virgin Islands",
+   2019,
+   30030
+  ],
+  "JAM": [
+   "Jamaica",
+   2019,
+   2948279
+  ],
+  "CYM": [
+   "Cayman Islands",
+   2019,
+   64948
+  ],
+  "BMU": [
+   "Bermuda",
+   2019,
+   63918
+  ],
+  "HMD": [
+   "Heard Island and McDonald Islands",
+   2019,
+   0
+  ],
+  "SHN": [
+   "Saint Helena",
+   2016,
+   4534
+  ],
+  "MUS": [
+   "Mauritius",
+   2019,
+   1265711
+  ],
+  "COM": [
+   "Comoros",
+   2019,
+   850886
+  ],
+  "STP": [
+   "S\u00e3o Tom\u00e9 and Principe",
+   2019,
+   215056
+  ],
+  "CPV": [
+   "Cabo Verde",
+   2019,
+   549935
+  ],
+  "MLT": [
+   "Malta",
+   2019,
+   502653
+  ],
+  "JEY": [
+   "Jersey",
+   2019,
+   107800
+  ],
+  "GGY": [
+   "Guernsey",
+   2019,
+   62792
+  ],
+  "IMN": [
+   "Isle of Man",
+   2019,
+   84584
+  ],
+  "ALD": [
+   "Aland",
+   2019,
+   29884
+  ],
+  "FRO": [
+   "Faroe Islands",
+   2019,
+   48678
+  ],
+  "IOA": [
+   "Indian Ocean Territories",
+   2016,
+   2387
+  ],
+  "IOT": [
+   "British Indian Ocean Territory",
+   2018,
+   3000
+  ],
+  "SGP": [
+   "Singapore",
+   2019,
+   5703569
+  ],
+  "NFK": [
+   "Norfolk Island",
+   2011,
+   2169
+  ],
+  "COK": [
+   "Cook Islands",
+   2016,
+   17459
+  ],
+  "TON": [
+   "Tonga",
+   2019,
+   104494
+  ],
+  "WLF": [
+   "Wallis and Futuna",
+   2018,
+   11558
+  ],
+  "WSM": [
+   "Samoa",
+   2019,
+   197097
+  ],
+  "SLB": [
+   "Solomon Islands",
+   2019,
+   669823
+  ],
+  "TUV": [
+   "Tuvalu",
+   2019,
+   11646
+  ],
+  "MDV": [
+   "Maldives",
+   2019,
+   530953
+  ],
+  "NRU": [
+   "Nauru",
+   2019,
+   12581
+  ],
+  "FSM": [
+   "Federated States of Micronesia",
+   2019,
+   113815
+  ],
+  "SGS": [
+   "South Georgia and the Islands",
+   2017,
+   30
+  ],
+  "FLK": [
+   "Falkland Islands",
+   2016,
+   3398
+  ],
+  "VUT": [
+   "Vanuatu",
+   2019,
+   299882
+  ],
+  "NIU": [
+   "Niue",
+   2018,
+   1620
+  ],
+  "ASM": [
+   "American Samoa",
+   2019,
+   55312
+  ],
+  "PLW": [
+   "Palau",
+   2019,
+   18008
+  ],
+  "GUM": [
+   "Guam",
+   2019,
+   167294
+  ],
+  "MNP": [
+   "Northern Mariana Islands",
+   2019,
+   57216
+  ],
+  "BHR": [
+   "Bahrain",
+   2019,
+   1641172
+  ],
+  "CSI": [
+   "Coral Sea Islands",
+   2019,
+   4
+  ],
+  "PGA": [
+   "Spratly Islands",
+   2017,
+   100
+  ],
+  "CLP": [
+   "Clipperton Island",
+   2019,
+   0
+  ],
+  "MAC": [
+   "Macao S.A.R",
+   2019,
+   640445
+  ],
+  "ATC": [
+   "Ashmore and Cartier Islands",
+   2019,
+   0
+  ],
+  "BJN": [
+   "Bajo Nuevo Bank (Petrel Is.)",
+   2019,
+   0
+  ],
+  "SER": [
+   "Serranilla Bank",
+   2019,
+   0
+  ],
+  "SCR": [
+   "Scarborough Reef",
+   2019,
+   0
+  ]
+ },
+ "shards": [
+  "8001fffffffffff",
+  "8003fffffffffff",
+  "8005fffffffffff",
+  "8007fffffffffff",
+  "8009fffffffffff",
+  "800bfffffffffff",
+  "800dfffffffffff",
+  "800ffffffffffff",
+  "8011fffffffffff",
+  "8013fffffffffff",
+  "8015fffffffffff",
+  "8017fffffffffff",
+  "8019fffffffffff",
+  "801bfffffffffff",
+  "801dfffffffffff",
+  "801ffffffffffff",
+  "8021fffffffffff",
+  "8023fffffffffff",
+  "8025fffffffffff",
+  "8027fffffffffff",
+  "8029fffffffffff",
+  "802bfffffffffff",
+  "802dfffffffffff",
+  "802ffffffffffff",
+  "8031fffffffffff",
+  "8035fffffffffff",
+  "8039fffffffffff",
+  "803dfffffffffff",
+  "803ffffffffffff",
+  "8041fffffffffff",
+  "8043fffffffffff",
+  "8045fffffffffff",
+  "8047fffffffffff",
+  "8049fffffffffff",
+  "804bfffffffffff",
+  "804dfffffffffff",
+  "804ffffffffffff",
+  "8053fffffffffff",
+  "8055fffffffffff",
+  "8057fffffffffff",
+  "8059fffffffffff",
+  "805bfffffffffff",
+  "805dfffffffffff",
+  "805ffffffffffff",
+  "8061fffffffffff",
+  "8063fffffffffff",
+  "8065fffffffffff",
+  "8067fffffffffff",
+  "8069fffffffffff",
+  "806bfffffffffff",
+  "806dfffffffffff",
+  "806ffffffffffff",
+  "8071fffffffffff",
+  "8073fffffffffff",
+  "8075fffffffffff",
+  "8077fffffffffff",
+  "8079fffffffffff",
+  "807bfffffffffff",
+  "807dfffffffffff",
+  "807ffffffffffff",
+  "8081fffffffffff",
+  "8083fffffffffff",
+  "8085fffffffffff",
+  "8089fffffffffff",
+  "808bfffffffffff",
+  "808dfffffffffff",
+  "808ffffffffffff",
+  "8095fffffffffff",
+  "8097fffffffffff",
+  "8099fffffffffff",
+  "809bfffffffffff",
+  "809dfffffffffff",
+  "809ffffffffffff",
+  "80a1fffffffffff",
+  "80a3fffffffffff",
+  "80a5fffffffffff",
+  "80a7fffffffffff",
+  "80a9fffffffffff",
+  "80abfffffffffff",
+  "80adfffffffffff",
+  "80b1fffffffffff",
+  "80b3fffffffffff",
+  "80b5fffffffffff",
+  "80b9fffffffffff",
+  "80bbfffffffffff",
+  "80bdfffffffffff",
+  "80bffffffffffff",
+  "80c1fffffffffff",
+  "80c3fffffffffff",
+  "80c9fffffffffff",
+  "80cbfffffffffff",
+  "80cdfffffffffff",
+  "80cffffffffffff",
+  "80d1fffffffffff",
+  "80d5fffffffffff",
+  "80d7fffffffffff",
+  "80d9fffffffffff",
+  "80dbfffffffffff",
+  "80ddfffffffffff",
+  "80dffffffffffff",
+  "80e1fffffffffff"
+ ],
+ "proxy": true
+}

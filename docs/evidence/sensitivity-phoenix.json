@@ -1,0 +1,96 @@
+{
+ "region": "phoenix",
+ "slotStartMs": 1792180080000,
+ "assumptionSets": [
+  {
+   "assumptionSet": "gen2-public-2026-10",
+   "visible": 458,
+   "eligible": 54,
+   "feasible": 54,
+   "allocated": 1,
+   "regionServedFraction": 0.5237216923282124,
+   "gatewaysUsed": 9
+  },
+  {
+   "assumptionSet": "gen1-puchol-2022",
+   "visible": 458,
+   "eligible": 54,
+   "feasible": 54,
+   "allocated": 1,
+   "regionServedFraction": 0.5237216923282124,
+   "gatewaysUsed": 9
+  }
+ ],
+ "extents": [
+  {
+   "label": "no background ring",
+   "cells": 242,
+   "backgroundCells": 0,
+   "allocated": 1,
+   "regionServedFraction": 0.5237216923282124
+  },
+  {
+   "label": "as modeled",
+   "cells": 242,
+   "backgroundCells": 60,
+   "allocated": 1,
+   "regionServedFraction": 0.5237216923282124
+  }
+ ],
+ "topGateway": "fcc-E240034",
+ "interventions": {
+  "lowerMask": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 0.5237216923282124,
+     "after": 0.6497773238479018,
+     "deltaPp": 12.6
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 0.5237216923282124,
+     "after": 0.6497773238479018,
+     "deltaPp": 12.6
+    }
+   ],
+   "robust": true
+  },
+  "disableTopGateway": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 0.5237216923282124,
+     "after": 0.5237216923282124,
+     "deltaPp": 0
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 0.5237216923282124,
+     "after": 0.5237216923282124,
+     "deltaPp": 0
+    }
+   ],
+   "robust": true
+  },
+  "doubleDemand": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 0.5237216923282124,
+     "after": 0.34601078173273553,
+     "deltaPp": -17.8
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 0.5237216923282124,
+     "after": 0.34601078173273553,
+     "deltaPp": -17.8
+    }
+   ],
+   "robust": true
+  }
+ },
+ "modelVersion": "63c5eaa",
+ "exportMs": 2482
+}

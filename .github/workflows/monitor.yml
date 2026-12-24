@@ -1,0 +1,46 @@
+name: monitor
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+permissions: { issues: write }
+concurrency:
+  group: fleet-monitor
+  cancel-in-progress: false
+jobs:
+  stale-check:
+    if: vars.STARTHREAD_PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check published fleet availability and age
+        id: freshness
+        env:
+          URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/meta.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 30 "$URL" | python3 -c '
+          import json, math, sys, time
+          built = json.load(sys.stdin)["buildMs"]
+          if type(built) not in (int, float) or not math.isfinite(built):
+              sys.exit("Invalid build timestamp")
+          age = time.time() - built / 1000
+          print(f"Fleet age in seconds: {age:.0f}")
+          if not -300 <= age <= 4 * 3600:
+              sys.exit("Fleet build time outside the expected range")
+          '
+      - name: Report a failed check once per open incident
+        if: failure() && steps.freshness.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          title="Published fleet unavailable or out of date"
+          existing=$(gh issue list --state open --search "in:title \"$title\"" --json title --jq '.[].title')
+          if ! grep -Fxq "$title" <<< "$existing"; then
+            gh issue create --title "$title" --body "Check the published metadata and the fleet workflow. Failed check at $RUN_URL"
+          fi

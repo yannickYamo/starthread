@@ -1,0 +1,2287 @@
+{
+ "version": 1,
+ "builtAt": "2026-10-27T17:08:24+00:00",
+ "dataDate": "2026-10-27",
+ "attribution": "ANATEL (CC BY 4.0); ACMA RRL; ISED (OGL – Canada); Ofcom WTR (OGL v3); regulator documents",
+ "coverage": "Brazil, Australia, Canada and the UK from registers; Nigeria, Norway, Ireland, France, Japan from regulator documents at town precision; no community-reported site",
+ "counts": {
+  "nodes": 115,
+  "gateways": 115,
+  "unknown": 0,
+  "byCountry": {
+   "BR": 41,
+   "AU": 40,
+   "CA": 20,
+   "GB": 8,
+   "NG": 2,
+   "NO": 1,
+   "IE": 1,
+   "FR": 1,
+   "JP": 1
+  }
+ },
+ "nodes": [
+  {
+   "id": "reg-anatel-br-0",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Camaquã, RS",
+   "lat": -30.82311,
+   "lon": -51.72141,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017699167",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-1",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Surubim, PE",
+   "lat": -7.85361,
+   "lon": -35.77944,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851068",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-2",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Presidente Prudente, SP",
+   "lat": -22.14611,
+   "lon": -51.47417,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012849837",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-3",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "São Gonçalo do Amarante, CE",
+   "lat": -3.67472,
+   "lon": -39.10278,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851459",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-4",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Luz, MG",
+   "lat": -19.80333,
+   "lon": -45.68111,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851483",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-5",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Santana de Parnaíba, SP",
+   "lat": -23.45639,
+   "lon": -46.94222,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851521",
+   "records": 12,
+   "supersedes": [
+    "osm-node-10536191421"
+   ]
+  },
+  {
+   "id": "reg-anatel-br-6",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Passa Quatro, MG",
+   "lat": -22.34944,
+   "lon": -44.94528,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851556",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-7",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Rio Negro, PR",
+   "lat": -26.08861,
+   "lon": -49.79278,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851645",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-8",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Porto Alegre, RS",
+   "lat": -29.98417,
+   "lon": -51.12083,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851750",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-9",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Mossoró, RN",
+   "lat": -5.15694,
+   "lon": -37.35361,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851793",
+   "records": 12,
+   "supersedes": [
+    "osm-node-10550747479"
+   ]
+  },
+  {
+   "id": "reg-anatel-br-10",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Guarapari, ES",
+   "lat": -20.55778,
+   "lon": -40.40861,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851858",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-11",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Aracaju, SE",
+   "lat": -11.08121,
+   "lon": -37.14671,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1015226326",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-12",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Fortaleza, CE",
+   "lat": -3.73532,
+   "lon": -38.46167,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1015775117",
+   "records": 100
+  },
+  {
+   "id": "reg-anatel-br-13",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Nova Santa Rita, RS",
+   "lat": -29.84286,
+   "lon": -51.2845,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016190791",
+   "records": 56
+  },
+  {
+   "id": "reg-anatel-br-14",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Osasco, SP",
+   "lat": -23.49053,
+   "lon": -46.77501,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016495096",
+   "records": 56
+  },
+  {
+   "id": "reg-anatel-br-15",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Montes Claros, MG",
+   "lat": -16.68361,
+   "lon": -43.83333,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851408",
+   "records": 12,
+   "supersedes": [
+    "osm-node-10536153395"
+   ]
+  },
+  {
+   "id": "reg-anatel-br-16",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Uruguaiana, RS",
+   "lat": -29.76556,
+   "lon": -56.52694,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851726",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-17",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Camaçari, BA",
+   "lat": -12.74833,
+   "lon": -38.28306,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851904",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-18",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Rio de Janeiro, RJ",
+   "lat": -22.81116,
+   "lon": -43.35282,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1015571902",
+   "records": 56
+  },
+  {
+   "id": "reg-anatel-br-19",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Rolândia, PR",
+   "lat": -23.33758,
+   "lon": -51.33104,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1015775079",
+   "records": 56
+  },
+  {
+   "id": "reg-anatel-br-20",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Santana de Parnaíba, SP",
+   "lat": -23.46618,
+   "lon": -46.86326,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1015775087",
+   "records": 56
+  },
+  {
+   "id": "reg-anatel-br-21",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Juazeiro do Norte, CE",
+   "lat": -7.21512,
+   "lon": -39.33672,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1015775125",
+   "records": 56
+  },
+  {
+   "id": "reg-anatel-br-22",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Imperatriz, MA",
+   "lat": -5.425,
+   "lon": -47.47547,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016500790",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-23",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Benevides, PA",
+   "lat": -1.35932,
+   "lon": -48.25825,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016501363",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-24",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Itaitinga, CE",
+   "lat": -3.89322,
+   "lon": -38.50808,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016501380",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-25",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Lauro de Freitas, BA",
+   "lat": -12.82798,
+   "lon": -38.35398,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016585850",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-26",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Caucaia, CE",
+   "lat": -3.75634,
+   "lon": -38.93792,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016609830",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-27",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Cuiabá, MT",
+   "lat": -15.6599,
+   "lon": -55.98295,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016648585",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-28",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Anápolis, GO",
+   "lat": -16.41399,
+   "lon": -48.89866,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017018062",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-29",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Brasília, DF",
+   "lat": -15.78957,
+   "lon": -47.91149,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017018070",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-30",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Formosa, GO",
+   "lat": -15.5518,
+   "lon": -47.27966,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017018089",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-31",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "São José dos Campos, SP",
+   "lat": -23.15909,
+   "lon": -45.88775,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017018097",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-32",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Ibirité, MG",
+   "lat": -20.04491,
+   "lon": -44.06177,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017698527",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-33",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Itaboraí, RJ",
+   "lat": -22.69667,
+   "lon": -42.87278,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012850983",
+   "records": 12,
+   "supersedes": [
+    "osm-node-10536153404"
+   ]
+  },
+  {
+   "id": "reg-anatel-br-34",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "João Câmara, RN",
+   "lat": -5.54611,
+   "lon": -35.81694,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1012851386",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-35",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Brasília, DF",
+   "lat": -15.94401,
+   "lon": -47.97877,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016648542",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-36",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Quixadá, CE",
+   "lat": -4.96322,
+   "lon": -39.03733,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016648569",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-37",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Manaus, AM",
+   "lat": -2.92674,
+   "lon": -59.99782,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "estação terrena 1014123442",
+   "records": 12
+  },
+  {
+   "id": "reg-anatel-br-38",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Vinhedo, SP",
+   "lat": -23.07715,
+   "lon": -47.01199,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016496475",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-39",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Barreira, CE",
+   "lat": -4.28699,
+   "lon": -38.64924,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1016609792",
+   "records": 44
+  },
+  {
+   "id": "reg-anatel-br-40",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Taquara, RS",
+   "lat": -29.66728,
+   "lon": -50.73628,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ANATEL",
+   "licence": "CC BY 4.0, Agência Nacional de Telecomunicações (Dados Abertos)",
+   "country": "BR",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "estação terrena 1017698543",
+   "records": 44
+  },
+  {
+   "id": "reg-acma-au-41",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Satellite ES (GSN#56) BROKEN HILL, NSW",
+   "lat": -31.99826,
+   "lon": 141.44106,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10021787",
+   "records": 1
+  },
+  {
+   "id": "reg-acma-au-42",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Satellite ES (GSN#3023) PIMBA, SA",
+   "lat": -31.25075,
+   "lon": 136.80133,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10021788",
+   "records": 3
+  },
+  {
+   "id": "reg-acma-au-43",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Satellite ES (GSN#55) BOOROWA, NSW",
+   "lat": -34.46209,
+   "lon": 148.70573,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10021789",
+   "records": 1,
+   "supersedes": [
+    "osm-node-8417980766"
+   ]
+  },
+  {
+   "id": "reg-acma-au-44",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station 19 Tarlinton St COBARGO, NSW",
+   "lat": -36.38861,
+   "lon": 149.89139,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10025047",
+   "records": 3
+  },
+  {
+   "id": "reg-acma-au-45",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Newell Highway SPRINGBROOK CREEK, NSW",
+   "lat": -30.43979,
+   "lon": 149.68385,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10025573",
+   "records": 3,
+   "supersedes": [
+    "osm-node-14078496259"
+   ]
+  },
+  {
+   "id": "reg-acma-au-46",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Great Eastern Highway BULLA BULLING, WA",
+   "lat": -31.02975,
+   "lon": 120.81982,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10025575",
+   "records": 3
+  },
+  {
+   "id": "reg-acma-au-47",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Capricorn Highway BOGANTUNGAN, QLD",
+   "lat": -23.64686,
+   "lon": 147.29128,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10025576",
+   "records": 3
+  },
+  {
+   "id": "reg-acma-au-48",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Earth Station Viney Creek Road W TEA GARDENS, NSW",
+   "lat": -32.59319,
+   "lon": 152.1042,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10026574",
+   "records": 1
+  },
+  {
+   "id": "reg-acma-au-49",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Earth Station Canyonleigh Road CANYONLEIGH, NSW",
+   "lat": -34.58976,
+   "lon": 150.18497,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10026575",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-50",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Earth Station Willows Siding Road WILLOWS, QLD",
+   "lat": -23.66668,
+   "lon": 147.50255,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10027459",
+   "records": 3,
+   "supersedes": [
+    "osm-node-14079775708"
+   ]
+  },
+  {
+   "id": "reg-acma-au-51",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "SpaceX Earth Station Mountview Drive TOONPAN, QLD",
+   "lat": -19.51861,
+   "lon": 146.87364,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10027460",
+   "records": 3
+  },
+  {
+   "id": "reg-acma-au-52",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Flinders Highway SELLHEIM, QLD",
+   "lat": -19.99972,
+   "lon": 146.42166,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10030347",
+   "records": 3,
+   "supersedes": [
+    "osm-node-14079780378"
+   ]
+  },
+  {
+   "id": "reg-acma-au-53",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Satellite Antenna 1 4 Eden Park Drive MACQUARIE PARK, NSW",
+   "lat": -33.78483,
+   "lon": 151.13095,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10034561",
+   "records": 14
+  },
+  {
+   "id": "reg-acma-au-54",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Great Western Highway BATHURST, NSW",
+   "lat": -33.43666,
+   "lon": 149.52242,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10036594",
+   "records": 5,
+   "supersedes": [
+    "osm-node-14078476796"
+   ]
+  },
+  {
+   "id": "reg-acma-au-55",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Sutton Road MAJURA, ACT",
+   "lat": -35.31836,
+   "lon": 149.24587,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10036595",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-56",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Forestry Road HARVEY, WA",
+   "lat": -33.06776,
+   "lon": 115.80187,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10036773",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-57",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Hill View Road AUGUSTA, WA",
+   "lat": -34.31733,
+   "lon": 115.15,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10037365",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-58",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Bribie Island Road NINGI, QLD",
+   "lat": -27.06842,
+   "lon": 153.05476,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10038449",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-59",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Emeny St TERANG, VIC",
+   "lat": -38.24318,
+   "lon": 142.92862,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10038450",
+   "records": 1
+  },
+  {
+   "id": "reg-acma-au-60",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Dawson St SALE, VIC",
+   "lat": -38.09667,
+   "lon": 147.09117,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10038451",
+   "records": 1
+  },
+  {
+   "id": "reg-acma-au-61",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Indwe Street WEST FOOTSCRAY, VIC",
+   "lat": -37.80392,
+   "lon": 144.8644,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041296",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-62",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Malaga Drive MALAGA, WA",
+   "lat": -31.86415,
+   "lon": 115.89587,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041297",
+   "records": 6
+  },
+  {
+   "id": "reg-acma-au-63",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Lorimer Street PORT MELBOURNE, VIC",
+   "lat": -37.82301,
+   "lon": 144.91539,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041298",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-64",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Coonawarra Road DARWIN, NT",
+   "lat": -12.432,
+   "lon": 130.88456,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041300",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-65",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Altone Road KIARA, WA",
+   "lat": -31.88061,
+   "lon": 115.94337,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041301",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-66",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Alderley Street HARRISTOWN, QLD",
+   "lat": -27.58207,
+   "lon": 151.91529,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041302",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-67",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Archerfield Airport ARCHERFIELD, QLD",
+   "lat": -27.57446,
+   "lon": 153.00253,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041751",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-68",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Raws Crescent HUME, ACT",
+   "lat": -35.39493,
+   "lon": 149.16675,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041752",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-69",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Warragul WARRAGUL, VIC",
+   "lat": -38.15073,
+   "lon": 145.89461,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041753",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-70",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Krueger WINNELLIE, NT",
+   "lat": -12.4297,
+   "lon": 130.86679,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10041754",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-71",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Ogradys Road KILMORE, VIC",
+   "lat": -37.30366,
+   "lon": 144.99602,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10042438",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-72",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Stuart Highway Tennant Creek, NT",
+   "lat": -19.6974,
+   "lon": 134.1763,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10043542",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-73",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Kluver Street Bald Hills, QLD",
+   "lat": -27.3133,
+   "lon": 153.0136,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10043543",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-74",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Findon Road Kidman Park, SA",
+   "lat": -34.9089,
+   "lon": 138.5327,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "site 10043544",
+   "records": 5
+  },
+  {
+   "id": "reg-acma-au-75",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Frankland St MITTAGONG, NSW",
+   "lat": -34.44495,
+   "lon": 150.43505,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E"
+   ],
+   "reference": "site 10045414",
+   "records": 2
+  },
+  {
+   "id": "reg-acma-au-76",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Mooramba Ave TUGGERAH, NSW",
+   "lat": -33.30954,
+   "lon": 151.42654,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E"
+   ],
+   "reference": "site 10045415",
+   "records": 2
+  },
+  {
+   "id": "reg-acma-au-77",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Frankston - Flinders Rd HASTINGS, VIC",
+   "lat": -38.28859,
+   "lon": 145.18062,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E"
+   ],
+   "reference": "site 10045416",
+   "records": 2
+  },
+  {
+   "id": "reg-acma-au-78",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Fitzgeralds Close CASTLEMAINE, VIC",
+   "lat": -37.07509,
+   "lon": 144.23462,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E"
+   ],
+   "reference": "site 10045417",
+   "records": 2
+  },
+  {
+   "id": "reg-acma-au-79",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Ipswich Rosewood Rd ROSEWOOD, QLD",
+   "lat": -27.64689,
+   "lon": 152.59632,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "E"
+   ],
+   "reference": "site 10045419",
+   "records": 2
+  },
+  {
+   "id": "reg-acma-au-80",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Starlink Earth Station Leeming Road NORTHAM, WA",
+   "lat": -31.64146,
+   "lon": 116.85244,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ACMA",
+   "licence": "ACMA Register of Radiocommunications Licences, redistribution of derived data permitted (LICENCE.TXT)",
+   "country": "AU",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "site 10045928",
+   "records": 3
+  },
+  {
+   "id": "reg-ised-ca-81",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Saint-Laurent, QC",
+   "lat": 45.48772,
+   "lon": -73.74236,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "TAFL 0002465460",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-82",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Janet, AB",
+   "lat": 50.99883,
+   "lon": -113.90673,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "E",
+    "Ka"
+   ],
+   "reference": "TAFL 0002465137",
+   "records": 10
+  },
+  {
+   "id": "reg-ised-ca-83",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Agnico Hope Bay",
+   "lat": 68.14411,
+   "lon": -106.61114,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002446599",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-84",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Agnico Meadowbank",
+   "lat": 65.40481,
+   "lon": -96.66181,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 4,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002436052",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-85",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Agnico Eagle Meliadin Mine",
+   "lat": 63.04206,
+   "lon": -92.22739,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 4,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002435749",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-86",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Edmonton",
+   "lat": 53.42447,
+   "lon": -113.70786,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002380244",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-87",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Strathmore",
+   "lat": 51.00806,
+   "lon": -113.07316,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002380200",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-88",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Balzac",
+   "lat": 51.18181,
+   "lon": -113.98504,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002379589",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-89",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Crossfield",
+   "lat": 51.44721,
+   "lon": -114.02173,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002378424",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-90",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Brooks",
+   "lat": 50.57013,
+   "lon": -111.94199,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002378326",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-91",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Centersquare",
+   "lat": 43.8386,
+   "lon": -79.31772,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002371150",
+   "records": 6
+  },
+  {
+   "id": "reg-ised-ca-92",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Apple Hill",
+   "lat": 45.22347,
+   "lon": -74.76392,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002368847",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-93",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Saint-Constant",
+   "lat": 45.39245,
+   "lon": -73.59935,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 40,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002361987",
+   "records": 6
+  },
+  {
+   "id": "reg-ised-ca-94",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Kuujjuaq-4",
+   "lat": 58.10976,
+   "lon": -68.39585,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002317946",
+   "records": 32
+  },
+  {
+   "id": "reg-ised-ca-95",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Brucejack",
+   "lat": 56.46576,
+   "lon": -130.18673,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002303377",
+   "records": 8
+  },
+  {
+   "id": "reg-ised-ca-96",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Iqaluit",
+   "lat": 63.75814,
+   "lon": -68.53968,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002172507",
+   "records": 32
+  },
+  {
+   "id": "reg-ised-ca-97",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "GSN-19",
+   "lat": 48.72539,
+   "lon": -86.37445,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002041228",
+   "records": 72
+  },
+  {
+   "id": "reg-ised-ca-98",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "GSN-21",
+   "lat": 44.46453,
+   "lon": -63.61308,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002041094",
+   "records": 72,
+   "supersedes": [
+    "osm-node-12338059871"
+   ]
+  },
+  {
+   "id": "reg-ised-ca-99",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "St. John's",
+   "lat": 47.56088,
+   "lon": -52.77541,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002039896",
+   "records": 64
+  },
+  {
+   "id": "reg-ised-ca-100",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "La Baie",
+   "lat": 48.31367,
+   "lon": -70.90889,
+   "precisionKm": 0.05,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "ISED",
+   "licence": "Open Government Licence – Canada, Innovation, Science and Economic Development Canada",
+   "country": "CA",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "TAFL 0002036480",
+   "records": 72
+  },
+  {
+   "id": "reg-ofcom-gb-101",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Morn Hill, Winchester",
+   "lat": 51.06022,
+   "lon": -1.26381,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1398959/1",
+   "records": 50
+  },
+  {
+   "id": "reg-ofcom-gb-102",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Wherstead, Suffolk",
+   "lat": 52.01916,
+   "lon": 1.14374,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1398998/1",
+   "records": 2
+  },
+  {
+   "id": "reg-ofcom-gb-103",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Woodwalton, Cambridgeshire",
+   "lat": 52.40518,
+   "lon": -0.21909,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1399007/1",
+   "records": 2
+  },
+  {
+   "id": "reg-ofcom-gb-104",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "East London",
+   "lat": 51.49958,
+   "lon": 0.16806,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1420616/1",
+   "records": 1
+  },
+  {
+   "id": "reg-ofcom-gb-105",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Goonhilly, Cornwall",
+   "lat": 50.04846,
+   "lon": -5.1793,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1422930/1",
+   "records": 1
+  },
+  {
+   "id": "reg-ofcom-gb-106",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Harlow, Essex",
+   "lat": 51.76728,
+   "lon": 0.06388,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1421212/1",
+   "records": 1
+  },
+  {
+   "id": "reg-ofcom-gb-107",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Chalfont Grove, Buckinghamshire",
+   "lat": 51.61347,
+   "lon": -0.57606,
+   "precisionKm": 0.01,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "Ofcom",
+   "licence": "Open Government Licence v3.0, Ofcom Wireless Telegraphy Register",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "licence 1420092/1",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-ng-108",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Ibeju-Lekki, Lagos",
+   "lat": 6.45,
+   "lon": 3.95,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "NG",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "NCC (Nigeria), gateway earth station licence 2022–2032",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-ng-109",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Ikire, Osun",
+   "lat": 7.37,
+   "lon": 4.19,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "NG",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "NCC (Nigeria), gateway earth station licence 2022–2032",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-no-110",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Åfjord",
+   "lat": 63.96,
+   "lon": 10.19,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "NO",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "Starlink Norway AS letter to Nkom, 2024-04-29",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-ie-111",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Garrettstown, Co. Cork",
+   "lat": 51.64,
+   "lon": -8.58,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "IE",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "ComReg document 25/36",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-fr-112",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Villenave-d'Ornon",
+   "lat": 44.78,
+   "lon": -0.54,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "FR",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "Arcep authorisation",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-jp-113",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Hitachinaka, Ibaraki",
+   "lat": 36.4,
+   "lon": 140.53,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "JP",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "MIC radio licence record, 2022-08-05",
+   "records": 1
+  },
+  {
+   "id": "reg-regulator-gb-114",
+   "kind": "gateway",
+   "operator": "SpaceX",
+   "name": "Fawley, Hampshire",
+   "lat": 50.82,
+   "lon": -1.34,
+   "precisionKm": 10.0,
+   "status": "licensed",
+   "dishes": 0,
+   "source": "regulator document",
+   "licence": "cited regulator document (facts only)",
+   "country": "GB",
+   "bands": [
+    "Ka"
+   ],
+   "reference": "Ofcom licence 1293217",
+   "records": 1
+  }
+ ]
+}

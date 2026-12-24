@@ -1,0 +1,103 @@
+{
+ "region": "paris",
+ "slotStartMs": 1792180065000,
+ "assumptionSets": [
+  {
+   "assumptionSet": "gen2-public-2026-10",
+   "visible": 525,
+   "eligible": 82,
+   "feasible": 32,
+   "allocated": 1,
+   "regionServedFraction": 0.2349099845809328,
+   "gatewaysUsed": 3
+  },
+  {
+   "assumptionSet": "gen1-puchol-2022",
+   "visible": 525,
+   "eligible": 82,
+   "feasible": 32,
+   "allocated": 1,
+   "regionServedFraction": 0.16785112074319083,
+   "gatewaysUsed": 3
+  }
+ ],
+ "extents": [
+  {
+   "label": "no background ring",
+   "cells": 313,
+   "backgroundCells": 0,
+   "allocated": 1,
+   "regionServedFraction": 0.250891888322352
+  },
+  {
+   "label": "as modeled",
+   "cells": 313,
+   "backgroundCells": 67,
+   "allocated": 1,
+   "regionServedFraction": 0.2349099845809328
+  },
+  {
+   "label": "wider ring",
+   "cells": 313,
+   "backgroundCells": 140,
+   "allocated": 1,
+   "regionServedFraction": 0.21902487404444967
+  }
+ ],
+ "topGateway": "osm-node-13196667387",
+ "interventions": {
+  "lowerMask": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 0.2349099845809328,
+     "after": 0.29984233789060455,
+     "deltaPp": 6.5
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 0.16785112074319083,
+     "after": 0.23798328191382773,
+     "deltaPp": 7
+    }
+   ],
+   "robust": true
+  },
+  "disableTopGateway": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 0.2349099845809328,
+     "after": 0.15757108307525575,
+     "deltaPp": -7.7
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 0.16785112074319083,
+     "after": 0.09500032565938103,
+     "deltaPp": -7.3
+    }
+   ],
+   "robust": true
+  },
+  "doubleDemand": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 0.2349099845809328,
+     "after": 0.11732501122846402,
+     "deltaPp": -11.8
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 0.16785112074319083,
+     "after": 0.08451030553634513,
+     "deltaPp": -8.3
+    }
+   ],
+   "robust": true
+  }
+ },
+ "modelVersion": "63c5eaa",
+ "exportMs": 7326
+}

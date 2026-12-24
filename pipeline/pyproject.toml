@@ -1,0 +1,52 @@
+[project]
+name = "starthread-pipeline"
+version = "0.1.0"
+description = "Starthread data pipeline: fetch, merge, validate and pack Starlink elements; allocation reference solver"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "h3>=4.5.0",
+    "httpx>=0.28.1",
+    "hypothesis>=6.169.1",
+    "numpy>=2.5.4",
+    "ortools>=9.15.6755",
+    "pillow>=12.3.0",
+    "pyshp>=3.1.6",
+    "pytest>=9.1.1",
+    "sgp4>=2.27",
+]
+
+[project.scripts]
+starthread-pipeline = "starthread_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.0",
+    "ruff>=0.17.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "SIM", "RUF", "C901", "PLR0912", "PLR0915", "S101"]
+ignore = ["E501", "N806", "N803", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 12
+
+[tool.ruff.lint.pylint]
+max-statements = 40
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011", "SIM", "S101"]
+"starthread_pipeline/alloc/model.py" = ["N802"]   # C, S, G are the formulation's set sizes

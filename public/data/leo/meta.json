@@ -1,0 +1,50 @@
+{
+ "version": 2,
+ "namePrefix": "KUIPER",
+ "count": 391,
+ "buildMs": 1792017152703.8494,
+ "refJd": 2461328.0,
+ "epochAgeH": {
+  "min": 0.8,
+  "median": 2.97,
+  "p95": 5.53,
+  "max": 6.78
+ },
+ "merge": {
+  "gp": 391,
+  "supgp": 391,
+  "overlap": 391,
+  "gp_only": 0,
+  "supgp_only": 0,
+  "chose_supgp": 391,
+  "chose_gp": 0,
+  "merged": 391
+ },
+ "sources": {
+  "fetch_log": [
+   {
+    "endpoint": "gp",
+    "http": 200,
+    "seconds": 0.4,
+    "status": "ok",
+    "records": 391,
+    "bytes": 163712
+   },
+   {
+    "endpoint": "supgp",
+    "http": 200,
+    "seconds": 0.3,
+    "status": "ok",
+    "records": 391,
+    "bytes": 176731
+   }
+  ]
+ },
+ "bytes": 17230,
+ "flags": {
+  "geocoderEnabled": true,
+  "soundEnabled": true,
+  "engineEnabled": true
+ },
+ "attribution": "Elements from CelesTrak (GP and SupGP; SupGP fitted from SpaceX public ephemerides). Not affiliated with SpaceX."
+}

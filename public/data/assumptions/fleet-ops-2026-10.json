@@ -1,0 +1,14 @@
+{
+  "id": "fleet-ops-2026-10",
+  "title": "Fleet operations assumptions for synthetic horizons, October 2026",
+  "note": "Inputs to the Fleet Office's replenishment and decay models. Results built on these are synthetic states, never future telemetry.",
+  "designLifeYears": { "value": 5, "provenance": "published", "source": "SpaceX statements on the Starlink design life (about five years), repeated in the 2026-01-01 lowering announcement" },
+  "randomFailurePerYear": { "value": 0.01, "provenance": "placeholder", "source": "No public failure rate; about 1 % per year is of the order of satellites reported failed in orbit over the fleet's life (McDowell's catalogue), not a fitted number" },
+  "satellitesPerLaunch": { "value": 27, "provenance": "inferred", "source": "Falcon 9 Starlink V2 mini launches in 2025-2026 carried 21-29 satellites" },
+  "launchesPerMonth": { "value": 10, "provenance": "inferred", "source": "Starlink launch cadence in 2025-2026, of the order of ten a month across all shells" },
+  "insertionAltKm": { "value": 300, "provenance": "inferred", "source": "Recent Starlink insertions near 280-350 km before orbit raising, visible in the census tails" },
+  "raisingKmPerDay": { "value": 2.5, "provenance": "inferred", "source": "Hall-effect orbit raising of a few km per day, from tracking of recent batches; varies with plane phasing waits" },
+  "ballisticM2PerKg": { "value": 0.02, "provenance": "inferred", "source": "C_D ≈ 2.2 with a mean cross-section of order 10 m² for an ~800 kg V2 mini (attitude-dependent; low-drag mode lower)" },
+  "exosphereKSolarMin": { "value": 650, "provenance": "published", "source": "Exospheric temperature near solar minimum, about 600-700 K (standard thermosphere models)" },
+  "exosphereKMean": { "value": 1000, "provenance": "published", "source": "Exospheric temperature at mean activity, about 1,000 K (standard thermosphere models)" }
+}

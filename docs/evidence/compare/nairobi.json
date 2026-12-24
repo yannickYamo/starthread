@@ -1,0 +1,138 @@
+{
+ "scenario": "nairobi",
+ "meta": {
+  "modelVersion": "35ebaf9",
+  "fleetBuildMs": 1792000103373.8584,
+  "constellation": "starlink",
+  "place": {
+   "lat": -1.2921,
+   "lon": 36.8219,
+   "label": "nairobi",
+   "precision": "area",
+   "areaName": "nairobi"
+  },
+  "assumptionSet": "gen2-public-2026-10",
+  "region": "nairobi",
+  "whatIf": {
+   "maskDeg": 25,
+   "disabledGateways": [],
+   "demandMultiplier": 1
+  },
+  "slotStartMs": 1792021530000
+ },
+ "fingerprint": "3230fbd8000bb8ef",
+ "counts": {
+  "cells": 322,
+  "satellites": 3612,
+  "gateways": 197,
+  "laserEdges": 17558,
+  "maxHops": 2
+ },
+ "demandMbps": 1019627.3,
+ "weightedDemand": 1202197.25,
+ "browser": {
+  "greedy": {
+   "objective": 0.0,
+   "jain": 0.0,
+   "servedCells": 0,
+   "violations": [],
+   "utilisation": {
+    "beamsCarrying": 0.0,
+    "satelliteCapacity": 0.0,
+    "backgroundShare": 0.0,
+    "gatewayCapacityInReach": 0.0,
+    "gatewaysInReach": 4,
+    "gatewaysSaturated": 0
+   },
+   "seconds": 0.0,
+   "claimedObjective": 0,
+   "reproduces": true
+  },
+  "demandAware": {
+   "objective": 0.0,
+   "jain": 0.0,
+   "servedCells": 0,
+   "violations": [],
+   "utilisation": {
+    "beamsCarrying": 0.0,
+    "satelliteCapacity": 0.0,
+    "backgroundShare": 0.0,
+    "gatewayCapacityInReach": 0.0,
+    "gatewaysInReach": 4,
+    "gatewaysSaturated": 0
+   },
+   "seconds": 0.0,
+   "claimedObjective": 0,
+   "reproduces": true
+  }
+ },
+ "greedy": {
+  "objective": 0.0,
+  "jain": 0.0,
+  "servedCells": 0,
+  "violations": [],
+  "utilisation": {
+   "beamsCarrying": 0.0,
+   "satelliteCapacity": 0.0,
+   "backgroundShare": 0.0,
+   "gatewayCapacityInReach": 0.0,
+   "gatewaysInReach": 4,
+   "gatewaysSaturated": 0
+  },
+  "seconds": null,
+  "source": "browser",
+  "gapToReference": null
+ },
+ "demandAware": {
+  "objective": 0.0,
+  "jain": 0.0,
+  "servedCells": 0,
+  "violations": [],
+  "utilisation": {
+   "beamsCarrying": 0.0,
+   "satelliteCapacity": 0.0,
+   "backgroundShare": 0.0,
+   "gatewayCapacityInReach": 0.0,
+   "gatewaysInReach": 4,
+   "gatewaysSaturated": 0
+  },
+  "seconds": null,
+  "source": "browser",
+  "gapToReference": null
+ },
+ "reference": {
+  "objective": 0.0,
+  "jain": 0.0,
+  "servedCells": 0,
+  "violations": [],
+  "utilisation": {
+   "beamsCarrying": 0.0,
+   "satelliteCapacity": 0.0,
+   "backgroundShare": 0.0,
+   "gatewayCapacityInReach": 0.0,
+   "gatewaysInReach": 4,
+   "gatewaysSaturated": 0
+  },
+  "seconds": 8.312774485908449,
+  "status": "optimal"
+ },
+ "referenceMaxMin": {
+  "objective": 0.0,
+  "jain": 0.0,
+  "servedCells": 0,
+  "violations": [],
+  "utilisation": {
+   "beamsCarrying": 0.0,
+   "satelliteCapacity": 0.0,
+   "backgroundShare": 0.0,
+   "gatewayCapacityInReach": 0.0,
+   "gatewaysInReach": 4,
+   "gatewaysSaturated": 0
+  },
+  "seconds": 13.724874037317932,
+  "status": "optimal",
+  "minServedFraction": 0.0,
+  "reachableCells": 321,
+  "unreachableCells": 0
+ }
+}

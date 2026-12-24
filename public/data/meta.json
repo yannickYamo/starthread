@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "count": 11154,
+ "buildMs": 1792000103373.8584,
+ "refJd": 2461327.0,
+ "epochAgeH": {
+  "min": 2.96,
+  "median": 4.74,
+  "p95": 6.13,
+  "max": 27.94
+ },
+ "merge": {
+  "gp": 11100,
+  "supgp": 11154,
+  "overlap": 11100,
+  "gp_only": 0,
+  "supgp_only": 54,
+  "chose_supgp": 11090,
+  "chose_gp": 10,
+  "merged": 11154
+ },
+ "sources": {
+  "fetch_log": [
+   {
+    "endpoint": "gp",
+    "http": 200,
+    "seconds": 6.0,
+    "status": "ok",
+    "records": 11100,
+    "bytes": 4699124
+   },
+   {
+    "endpoint": "supgp",
+    "http": 200,
+    "seconds": 4.9,
+    "status": "ok",
+    "records": 11154,
+    "bytes": 5089700
+   }
+  ]
+ },
+ "bytes": 490802,
+ "flags": {
+  "geocoderEnabled": true,
+  "soundEnabled": true,
+  "engineEnabled": true
+ },
+ "attribution": "Elements from CelesTrak (GP and SupGP; SupGP fitted from SpaceX public ephemerides). Not affiliated with SpaceX."
+}

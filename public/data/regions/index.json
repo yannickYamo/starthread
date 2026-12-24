@@ -1,0 +1,42 @@
+[
+ {
+  "name": "falklands",
+  "lat": -51.7,
+  "lon": -59.0,
+  "radiusKm": 150.0,
+  "cells": 381,
+  "wider": false
+ },
+ {
+  "name": "nairobi",
+  "lat": -1.2921,
+  "lon": 36.8219,
+  "radiusKm": 150.0,
+  "cells": 321,
+  "wider": false
+ },
+ {
+  "name": "paris",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "radiusKm": 150.0,
+  "cells": 380,
+  "wider": true
+ },
+ {
+  "name": "phoenix",
+  "lat": 33.4484,
+  "lon": -112.074,
+  "radiusKm": 150.0,
+  "cells": 302,
+  "wider": false
+ },
+ {
+  "name": "tromso",
+  "lat": 69.65,
+  "lon": 18.96,
+  "radiusKm": 150.0,
+  "cells": 450,
+  "wider": false
+ }
+]

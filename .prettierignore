@@ -1,0 +1,10 @@
+dist
+node_modules
+pipeline/.venv
+public/data
+*.webp
+*.png
+*.bin
+fixtures
+pipeline/scenarios/
+docs/evidence/

@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Starthread Explore</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23F3E9D2'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23E8743B'/%3E%3C/svg%3E"
+    />
+    <meta
+      name="description"
+      content="Explore Starlink orbits above a place and see how a simulation allocates capacity."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=League+Gothic&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="/src/ui/app.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Painted Earth with the Starlink constellation"></canvas>
+
+    <div id="find" class="panel">
+      <div class="mast">
+        <svg width="38" height="28" viewBox="0 0 38 28" fill="none" aria-hidden="true">
+          <circle cx="19" cy="14" r="10" stroke="currentColor" stroke-width="2" />
+          <ellipse
+            cx="19"
+            cy="14"
+            rx="19"
+            ry="5"
+            transform="rotate(-32 19 14)"
+            stroke="var(--signal)"
+            stroke-width="1.6"
+          />
+          <circle cx="33" cy="4.4" r="3" fill="var(--thread-active)" />
+        </svg>
+        <strong>Starthread</strong><span><span id="count-landing">—</span> satellites</span>
+      </div>
+      <h1>Check coverage</h1>
+      <label for="q">City, address or GPS coordinates</label>
+      <div class="search-line">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <circle cx="10" cy="10" r="7" />
+          <path d="m15 15 6 6" />
+        </svg>
+        <input
+          id="q"
+          type="search"
+          autocomplete="off"
+          placeholder="Try Paris or 48.86, 2.35"
+          aria-describedby="lookup-note landing-msg"
+        />
+      </div>
+      <ul id="results" hidden></ul>
+      <div id="landing-row">
+        <button id="locate" type="button">Use my location</button>
+        <span class="dim small">or pick a point on Earth</span>
+      </div>
+      <span id="landing-msg" aria-live="polite"></span>
+      <p id="lookup-note" class="dim small">Text lookup via Photon · GPS coordinates parsed locally</p>
+      <div id="pending" hidden>
+        <span class="label">a point on the globe</span> <span id="pending-label" class="mono"></span>
+        <button id="start-here" type="button">Start from here</button>
+      </div>
+      <p id="landing-foot">Independent simulation · Orbits from CelesTrak</p>
+    </div>
+
+    <div id="strip">
+      <div class="panel">
+        <select id="constellation" aria-label="Constellation">
+          <option value="starlink">Starlink</option>
+          <option value="leo">Amazon Leo</option>
+        </select>
+        <span id="live"><span id="livelabel">Fleet</span></span> · <span id="age">loading</span>
+        <span
+          id="leo-note"
+          class="tag"
+          hidden
+          title="Amazon has published no elevation mask, latency or capacity figures; its US gateways come from FCC filings"
+          >orbits only</span
+        >
+        <span id="projected" class="tag warm" hidden role="status"></span>
+      </div>
+      <div class="panel" id="time">
+        <button type="button" id="time-live" title="Return to the current time">Now</button>
+        <button type="button" id="time-pause" title="Pause">❚❚</button>
+        <button type="button" id="time-fast" title="30 times faster">▷▷</button>
+        <span id="time-label">1× speed</span>
+        <input
+          id="time-scrub"
+          type="range"
+          min="-4320"
+          max="4320"
+          step="5"
+          value="0"
+          aria-label="Scrub time, minutes from now"
+        />
+      </div>
+      <div id="right">
+        <button id="skip" type="button" hidden>Skip flight</button>
+        <button id="another" type="button" hidden>Another place</button>
+        <button id="coverage-open" type="button" aria-controls="sheet" hidden>Coverage</button>
+        <button id="sheet-open" type="button" aria-controls="sheet">Explore</button>
+        <div id="help" class="panel">
+          <button type="button" id="helpbtn" aria-expanded="false" aria-controls="legend" aria-label="About this view">
+            ?
+          </button>
+          <div id="legend" class="panel" hidden>
+            <p>
+              Drag Earth to turn it. Zoom in to inspect satellites and brass ground sites. Each satellite is positioned
+              from public orbital elements at the selected time and drawn about a thousand times larger than the
+              satellite so you can see it.
+            </p>
+            <p>
+              Threads go to the satellites above 25° over your point. The warm one is a <em>modeled</em> slot, not your
+              terminal's real assignment.
+            </p>
+            <p>
+              Not affiliated with SpaceX or Starlink. Elements from CelesTrak, fitted from SpaceX ephemerides. Map ©
+              OpenStreetMap contributors, tiles by OpenFreeMap.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="overhead-hint" class="panel" hidden role="status">
+      <span id="overhead-text">—</span>
+      <button id="overhead-start" type="button">See them from the ground</button>
+    </div>
+    <aside id="sheet" class="panel" hidden aria-label="Explore">
+      <div id="sheet-tabs">
+        <div role="tablist" aria-label="Explore views" class="tabs">
+          <button id="tab-sky" role="tab" type="button" aria-selected="true" aria-controls="pane-sky">My sky</button>
+          <button id="tab-sat" role="tab" type="button" aria-selected="false" aria-controls="pane-sat">
+            Satellite
+          </button>
+          <button id="tab-ground" role="tab" type="button" aria-selected="false" aria-controls="pane-ground">
+            Ground
+          </button>
+          <button id="tab-fleet" role="tab" type="button" aria-selected="false" aria-controls="pane-fleet">
+            Fleet
+          </button>
+          <button id="tab-why" role="tab" type="button" aria-selected="false" aria-controls="pane-why">Why</button>
+          <button id="tab-mission" role="tab" type="button" aria-selected="false" aria-controls="pane-mission">
+            Mission
+          </button>
+        </div>
+        <button type="button" id="more-views" aria-expanded="false" aria-controls="tab-fleet tab-mission">More</button>
+        <h2 id="coverage-heading" class="coverage-only">Coverage</h2>
+        <button id="sheet-close" type="button" aria-label="Close">×</button>
+      </div>
+      <section id="pane-sky" role="tabpanel" aria-labelledby="tab-sky">
+        <div class="counts">
+          <div><b id="sky-horizon">—</b><span class="label">above horizon</span></div>
+          <div><b id="sky-mask">—</b><span class="label">above 25°</span></div>
+          <div><b id="sky-choice">—</b><span class="label">modeled choice</span></div>
+        </div>
+        <p class="dim small">
+          The model prefers stable satellites carrying traffic for the local H3 cell, then ranks by stability and
+          elevation. A decision can keep the same satellite. Actual service is unknown.
+        </p>
+        <div class="row-controls">
+          <input
+            id="sky-search"
+            type="search"
+            placeholder="Satellite name or NORAD id"
+            aria-label="Search satellites"
+          />
+          <select id="sky-sort" aria-label="Sort by">
+            <option value="el">elevation</option>
+            <option value="az">azimuth</option>
+            <option value="shell">shell</option>
+          </select>
+        </div>
+        <p id="sky-unplaced" class="dim small">
+          Set a place to see the satellites above it. Search below still finds any satellite.
+        </p>
+        <div id="sky-list" class="list"></div>
+        <p id="sky-empty" class="dim small" hidden>Nothing overhead matches.</p>
+      </section>
+      <section id="pane-sat" role="tabpanel" aria-labelledby="tab-sat" hidden>
+        <p id="pane-sat-empty" class="dim small">
+          Select a satellite from the list, a chip, or by clicking it on the globe or the map.
+        </p>
+        <div id="pane-sat-body" hidden>
+          <h2 id="sat-name">—</h2>
+          <span id="sat-pref" class="tag" hidden title="the preferred candidate under modeled geometry"
+            >modeled choice</span
+          >
+          <dl>
+            <dt>NORAD</dt>
+            <dd id="sat-id" class="mono">—</dd>
+            <dt>shell</dt>
+            <dd id="sat-shell" class="mono">—</dd>
+            <dt>altitude</dt>
+            <dd id="sat-alt" class="mono">—</dd>
+            <dt>sub-point</dt>
+            <dd id="sat-pos" class="mono">—</dd>
+            <dt>elements</dt>
+            <dd id="sat-source" class="mono">—</dd>
+            <dt>elevation</dt>
+            <dd id="sat-el" class="mono">—</dd>
+            <dt>azimuth</dt>
+            <dd id="sat-az" class="mono">—</dd>
+            <dt>range</dt>
+            <dd id="sat-range" class="mono">—</dd>
+            <dt>horizon</dt>
+            <dd id="sat-horizon" class="mono">—</dd>
+            <dt>site</dt>
+            <dd id="sat-site" class="mono">select a site in Ground to see the geometry</dd>
+          </dl>
+          <div class="row-controls">
+            <button id="sat-follow" type="button" class="primary">Follow this satellite</button>
+            <button id="sat-deselect" type="button">Deselect</button>
+          </div>
+        </div>
+      </section>
+      <section id="pane-fleet" role="tabpanel" aria-labelledby="tab-fleet" hidden>
+        <p id="fleet-total" class="dim small">—</p>
+        <p class="dim small">
+          Shells grouped by inclination from today's elements; the altitude band is the 10th to 90th percentile. Select
+          a shell to isolate it on the globe and the map. Satellites far below a band are raising, lowering or decaying.
+        </p>
+        <div id="fleet-list" class="list"></div>
+        <p class="label">filed plan against today</p>
+        <div id="fo-plan"></div>
+        <p class="dim small">
+          Filed: what the operator asked for and the regulator granted (hover for the source). Today: satellites in the
+          elements, which include those raising, lowering and decaying. Lowered shells keep their inclination.
+        </p>
+        <div id="fo-shell" hidden>
+          <p class="label" id="fo-shell-title">—</p>
+          <svg id="fo-planes" viewBox="0 0 300 30" role="img" aria-label="Satellites per orbital plane"></svg>
+          <p id="fo-planes-line" class="small">—</p>
+          <p id="fo-decay" class="small">—</p>
+          <div class="row-controls">
+            <label class="label sentence" for="fo-cadence">launches a month to this shell</label>
+            <select id="fo-cadence">
+              <option value="">steady</option>
+              <option value="0">none</option>
+              <option value="0.5">0.5</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+          <svg id="fo-horizon" viewBox="0 0 300 90" role="img" aria-label="Synthetic replenishment horizon"></svg>
+          <p id="fo-horizon-line" class="small">—</p>
+          <div class="row-controls">
+            <button id="fo-batch" class="secondary" type="button">Test a launch batch over this place</button>
+            <span class="dim small">runs in Mission: 27 satellites at 480 km in the plane overhead, same ladder</span>
+          </div>
+        </div>
+      </section>
+      <section id="pane-why" role="tabpanel" aria-labelledby="tab-why" hidden>
+        <p id="why-empty" class="dim small">Set a place to see why satellites above it do or do not connect.</p>
+        <div id="why-body" hidden>
+          <h2 id="why-summary"></h2>
+          <p id="why-loss"></p>
+          <p class="small" id="slot-reason"></p>
+          <p class="small" id="local-impact"></p>
+          <p class="small dim">Select a row to inspect satellites. Actual service is unknown.</p>
+          <div id="rungs"></div>
+          <div id="rung-detail" class="list" hidden></div>
+          <p class="dim small">Assumption set <span id="why-assumptions">—</span></p>
+          <details id="slot-history">
+            <summary>Handovers &amp; gaps · 15 s decisions</summary>
+            <p id="handover-summary" class="small"></p>
+            <p id="capacity-history" class="small"></p>
+            <ol class="small" id="handover-events"></ol>
+            <p class="dim small">Modeled choices · gaps below 25° · resets on time jumps</p>
+          </details>
+          <p id="traffic-mix" class="small"></p>
+          <p class="small" id="cell-info"></p>
+          <p id="why-region" class="dim small">—</p>
+          <div class="row-controls">
+            <label class="label" for="why-mask">Minimum elevation</label>
+            <select id="why-mask">
+              <option value="25">25°</option>
+              <option value="20">20°</option>
+              <option value="15">15°</option>
+              <option value="10">10°</option>
+            </select>
+            <label class="label" for="why-demand">Test regional demand</label>
+            <select id="why-demand">
+              <option value="1">Current</option>
+              <option value="2">Double</option>
+              <option value="4">Quadruple</option>
+            </select>
+          </div>
+          <p class="label sentence">gateways the model routed through</p>
+          <div id="why-gateways" class="list"></div>
+          <p id="why-gateways-empty" class="dim small" hidden>none this slot</p>
+          <p id="why-served" class="dim small">—</p>
+          <div id="why-path" hidden>
+            <p class="label">the modeled signal path</p>
+            <ol id="why-path-hops" class="hops"></ol>
+            <p id="why-floor" class="dim small">—</p>
+            <p id="why-operator" class="dim small">—</p>
+          </div>
+        </div>
+      </section>
+      <section id="pane-mission" role="tabpanel" aria-labelledby="tab-mission" hidden>
+        <details id="country-run" hidden open>
+          <summary class="label">coverage</summary>
+          <div class="world-tool">
+            <h3>Where does the modeled capacity go?</h3>
+            <div class="row-controls">
+              <button type="button" id="world-run" class="primary">World allocation</button>
+              <select id="world-level" hidden aria-label="Map resolution">
+                <option value="3">Regional</option>
+                <option value="2">Continental</option>
+                <option value="1">Overview</option>
+              </select>
+              <button id="world-clear" type="button" hidden>Clear</button>
+            </div>
+            <div class="small" id="world-status" role="status"></div>
+            <div id="world-key" hidden>
+              <strong id="world-summary">Regional allocation · coarse grid</strong>
+              <p class="small">
+                Grey means no modeled allocation. Missing gateway data and grid size can limit the result even where
+                service exists.
+              </p>
+              <div class="ramp"></div>
+              <div class="ramp-labels small"><span>None allocated</span><span>Demand met</span></div>
+            </div>
+            <details>
+              <summary class="dim small">How this estimate works</summary>
+              <p class="small">
+                We estimate population from country totals and night lights. One terminal per 100 people follows a daily
+                profile that peaks near 85% of 5 Mbps. We add simulated ships and aircraft. Each H3 region is tested at
+                its centre. Each region shares satellite and gateway resources. Blank areas have no modeled traffic or
+                lack data. Run again after changing time.
+              </p>
+            </details>
+          </div>
+          <div id="country-study">
+            <h3>Country capacity</h3>
+            <p id="country-intro" class="dim small">
+              Compare where people live with how much traffic the network can carry.
+            </p>
+
+            <div class="row-controls">
+              <select id="country-pick" aria-describedby="country-status" aria-label="Country"></select>
+              <button id="country-run-btn" disabled class="primary" type="button">Run model</button>
+              <button id="country-cancel" class="secondary" type="button" hidden>Cancel</button>
+              <span id="country-status" class="dim small" role="status" aria-live="polite"></span>
+            </div>
+            <progress id="country-progress" aria-label="Calculating country capacity" hidden></progress>
+            <details id="country-settings">
+              <summary class="label">Model settings</summary>
+              <div class="lever-grid">
+                <label class="lever"
+                  ><span class="label">when</span
+                  ><select id="country-time">
+                    <option value="now" selected>one slot</option>
+                    <option value="over">over the next 90 minutes</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">weather</span
+                  ><select id="country-weather">
+                    <option value="" selected>clear sky</option>
+                    <option value="0.1">heavy rain (the wettest 9 hours a year)</option>
+                    <option value="0.01">a storm (the wettest hour a year)</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">satellites</span
+                  ><select id="country-fleet">
+                    <option value="0.5">half as many</option>
+                    <option value="1" selected>as today</option>
+                    <option value="1.5">50% more</option>
+                    <option value="2">twice as many</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">demand</span
+                  ><select id="country-demand">
+                    <option value="capacity">Capacity ceiling (Puchol)</option>
+                    <option value="population">population × 1% × rate</option>
+                    <option value="profile" selected>Home &amp; office demand by local time</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">priority</span
+                  ><select id="country-priority">
+                    <option value="nadir">nadir first</option>
+                    <option value="slant">maximum slant first</option>
+                    <option value="demand" selected>largest demand first</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">TDM share</span
+                  ><select id="country-tdm">
+                    <option value="">default</option>
+                    <option value="1">100%</option>
+                    <option value="2">50%</option>
+                    <option value="4">25%</option>
+                    <option value="10">10%</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">beam spread</span
+                  ><select id="country-spread">
+                    <option value="">default</option>
+                    <option value="1">none</option>
+                    <option value="5">5 areas</option>
+                    <option value="10">10 areas</option>
+                    <option value="30">30 areas</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">beams per area</span
+                  ><select id="country-beams">
+                    <option value="">default</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="4">4</option>
+                    <option value="6">6</option>
+                    <option value="8">8</option>
+                    <option value="none">uncapped</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">GSO protection</span
+                  ><select id="country-gso">
+                    <option value="">default</option>
+                    <option value="16">±16°</option>
+                    <option value="10">±10°</option>
+                    <option value="0">off</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">assumption set</span
+                  ><select id="country-set">
+                    <option value="gen2-public-2026-10">public figures, 2026</option>
+                    <option value="gen1-puchol-2022">Puchol 2022</option>
+                  </select></label
+                >
+                <label class="lever"
+                  ><span class="label">fewest people</span
+                  ><input id="country-popmin" type="number" min="1" step="1" placeholder="1"
+                /></label>
+                <label class="lever"
+                  ><span class="label">most people</span
+                  ><input id="country-popmax" type="number" min="0" step="1" placeholder="none"
+                /></label>
+                <label class="lever"
+                  ><span class="label">Mbps per home</span
+                  ><input id="country-cir" type="number" min="0.1" step="0.1" value="5"
+                /></label>
+                <label class="lever lever-check"
+                  ><input id="country-neighbours" type="checkbox" checked /><span class="small"
+                    >neighbouring countries compete for the satellites (off: this country alone, as Puchol)</span
+                  ></label
+                >
+                <label class="lever lever-check"
+                  ><input id="country-umfus" type="checkbox" /><span class="small"
+                    >US gateways without 27.5–28.35 GHz</span
+                  ></label
+                >
+              </div>
+            </details>
+            <div id="country-legend" hidden>
+              <div id="country-layer" class="seg" role="radiogroup" aria-label="The map shows">
+                <button type="button" role="radio" aria-checked="true" data-layer="population">People</button>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked="false"
+                  data-layer="result"
+                  title="Runs the model if it has not run yet"
+                >
+                  Service
+                </button>
+              </div>
+              <div id="country-ramp" class="ramp" aria-hidden="true"></div>
+              <div class="ramp-labels small"><span id="country-ramp-lo"></span><span id="country-ramp-hi"></span></div>
+              <p id="country-ramp-note" class="dim small"></p>
+            </div>
+            <div id="country-output" hidden>
+              <p id="country-outcome" class="outcome"></p>
+              <div id="country-breakdown" hidden>
+                <div class="bar" aria-hidden="true"></div>
+                <div class="area-counts small"></div>
+                <p class="small" id="country-explain"></p>
+              </div>
+              <p id="country-caveat" class="dim small"></p>
+              <dl id="country-results" class="country-results"></dl>
+              <details id="country-more">
+                <summary class="label">Model details</summary>
+                <dl id="country-results-more" class="country-results"></dl>
+              </details>
+
+              <div class="row-controls">
+                <button id="country-csv" class="secondary" type="button">Export CSV</button>
+                <button id="country-clear" class="secondary" type="button">Clear map</button>
+              </div>
+            </div>
+          </div>
+        </details>
+        <p id="mission-empty" class="dim small">Choose a location for a separate local scenario.</p>
+        <div id="mission-body" hidden>
+          <div class="row-controls">
+            <label class="label" for="mission-pick">mission</label>
+            <select id="mission-pick">
+              <option value="">free scenario</option>
+            </select>
+          </div>
+          <p id="mission-question" class="small" hidden></p>
+          <p id="mission-phone" class="dim small">
+            On a phone Mission Control is read-only: pick a mission to run it. Levers and the diagnosis need a larger
+            screen.
+          </p>
+          <p id="mission-region" class="dim small">—</p>
+          <details id="mission-levers" open>
+            <summary class="label">levers</summary>
+            <div class="lever-grid">
+              <label class="lever"
+                ><span class="label">mask</span
+                ><select id="lever-mask">
+                  <option value="">set</option>
+                  <option value="25">25°</option>
+                  <option value="20">20°</option>
+                  <option value="15">15°</option>
+                  <option value="10">10°</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">demand</span
+                ><select id="lever-demand">
+                  <option value="">×1</option>
+                  <option value="0.25">×¼</option>
+                  <option value="0.5">×½</option>
+                  <option value="2">×2</option>
+                  <option value="4">×4</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">beams</span
+                ><select id="lever-beams">
+                  <option value="">set</option>
+                  <option value="2">×2</option>
+                  <option value="4">×4</option>
+                  <option value="0.5">×½</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">TDM slots</span
+                ><select id="lever-tdm">
+                  <option value="">set</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="4">4</option>
+                  <option value="8">8</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">laser</span
+                ><select id="lever-laser">
+                  <option value="">set</option>
+                  <option value="2">×2</option>
+                  <option value="0.5">×½</option>
+                  <option value="0">off</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">hop limit</span
+                ><select id="lever-hops">
+                  <option value="">set</option>
+                  <option value="0">0</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">priority</span
+                ><select id="lever-priority">
+                  <option value="">×1</option>
+                  <option value="4">×4</option>
+                  <option value="16">×16</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">policy</span
+                ><select id="lever-policy">
+                  <option value="throughput">throughput</option>
+                  <option value="share">share</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">window</span
+                ><select id="lever-window">
+                  <option value="">this slot</option>
+                  <option value="8">2 min (8 slots)</option>
+                  <option value="40">10 min (40 slots)</option>
+                </select></label
+              >
+              <label class="lever"
+                ><span class="label">launch batch</span
+                ><select id="lever-batch">
+                  <option value="">none</option>
+                  <option value="overhead">27 at 480 km, plane overhead</option>
+                </select></label
+              >
+              <label class="lever wide"
+                ><span class="label">+gateway</span
+                ><select id="lever-gateway">
+                  <option value="">none</option>
+                </select></label
+              >
+              <label class="lever wide"
+                ><span class="label">fail gateway</span
+                ><select id="lever-fail">
+                  <option value="">none</option>
+                </select></label
+              >
+              <label class="lever wide"
+                ><span class="label">counterfactual</span
+                ><select id="lever-lowering">
+                  <option value="">none</option>
+                  <option value="raise">raise the 480 km shell back to 550 km</option>
+                  <option value="lower">lower what is left at 550 km to 480 km</option>
+                </select></label
+              >
+              <label class="lever wide"
+                ><span class="label">fraction moved <span id="lever-fraction-v" class="mono">100%</span></span
+                ><input id="lever-fraction" type="range" min="0" max="100" value="100"
+              /></label>
+            </div>
+            <p id="mission-levers-line" class="dim small">baseline: no lever set</p>
+          </details>
+          <div class="row-controls">
+            <button id="mission-run" type="button" class="primary">Run scenario</button>
+            <button id="mission-diagnose" class="secondary" type="button">Diagnose</button>
+            <button id="mission-cancel" class="secondary" type="button" hidden>Cancel</button>
+            <button id="mission-view" class="secondary" type="button">See the region</button>
+            <span id="mission-progress" class="mono dim" aria-live="polite"></span>
+          </div>
+          <div id="mission-results" hidden>
+            <p class="label sentence">this slot, baseline → scenario</p>
+            <dl class="kv" id="mission-metrics"></dl>
+            <div class="row-controls">
+              <label class="label" for="mission-wipe">compare</label>
+              <input
+                id="mission-wipe"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Wipe between baseline and scenario on the globe"
+              />
+              <span class="dim small">← baseline · scenario →</span>
+            </div>
+            <p id="mission-window" class="small" hidden></p>
+            <p id="mission-route" class="small" hidden></p>
+            <p id="mission-contract" class="small" hidden role="status"></p>
+          </div>
+          <div id="mission-diagnosis" hidden>
+            <p class="label sentence">what limits this slot, and what each relaxation buys</p>
+            <svg id="mission-bars" viewBox="0 0 320 150" role="img" aria-label="Relaxation gains"></svg>
+            <p id="mission-robustness" class="small">—</p>
+            <p class="label sentence">decision brief (generated from the numbers above)</p>
+            <p id="mission-brief" class="small">—</p>
+          </div>
+          <div class="row-controls">
+            <button id="mission-export" class="secondary" type="button" hidden>Export JSON</button>
+            <span id="mission-note" class="dim small"
+              >Modeled on the public formulation; no result here is an operator statement.</span
+            >
+          </div>
+        </div>
+      </section>
+      <section id="pane-ground" role="tabpanel" aria-labelledby="tab-ground" hidden>
+        <button id="ground-toggle" type="button" aria-pressed="false">Show ground network</button>
+        <div id="ground-card" class="card" hidden></div>
+        <p id="ground-meta" class="dim small">Loading the ground network…</p>
+        <div id="ground-list" class="list"></div>
+      </section>
+      <details class="small dim">
+        <summary>Data sources &amp; model version</summary>
+        <p id="provenance">—</p>
+      </details>
+    </aside>
+
+    <div id="hud" hidden>
+      <div class="panel">
+        <div id="place-sky" hidden>
+          <div>
+            <div id="place-name"></div>
+            <div id="place-verdict" aria-live="polite"></div>
+          </div>
+          <button type="button" id="why-open" aria-controls="sheet" hidden>Why?</button>
+        </div>
+        <div id="local-results">
+          <dl id="answers">
+            <div>
+              <dt>In view</dt>
+              <dd><span id="place-count"></span><span id="cell-route"></span></dd>
+            </div>
+            <div id="cell-strip" hidden>
+              <dt>Capacity</dt>
+              <dd>
+                <span id="cell-figures"
+                  ><b id="cell-met">—</b> of modeled demand met · <b id="cell-sats">—</b>
+                  <span id="cell-sats-noun">satellites serve</span> this area ·
+                  <b id="cell-density">—</b> people/km²</span
+                >
+                <span id="cell-outcome"></span>
+                <span class="dim" id="cell-source" hidden></span>
+              </dd>
+            </div>
+            <div id="stability">
+              <dt>Stability</dt>
+              <dd id="forecast"></dd>
+            </div>
+          </dl>
+        </div>
+        <div id="copy">Finding satellites…</div>
+        <div id="small" hidden></div>
+        <div id="readouts" hidden>
+          <span><span class="label">sat</span> <span class="v" id="r-id">—</span></span>
+          <span><span class="label">el</span> <span class="v" id="r-el">—</span></span>
+          <span><span class="label">az</span> <span class="v" id="r-az">—</span></span>
+          <span><span class="label">alt</span> <span class="v" id="r-alt">—</span></span>
+          <span><span class="label">shell</span> <span class="v" id="r-shell">—</span></span>
+          <span id="slotrow" hidden
+            ><span class="label">Next decision</span> <span class="v" id="r-slot">—</span
+            ><span class="tag">modeled</span></span
+          >
+        </div>
+        <div id="chips" hidden aria-label="Candidate satellites"></div>
+        <p id="thread-legend" class="small" hidden>
+          <span class="lg-modeled"><span class="sw sw-active"></span> model choice</span>
+          <span class="lg-modeled"><span class="sw sw-next"></span> alternate</span>
+          <span><span class="sw sw-other"></span> <span id="lg-other">above 25°</span></span>
+        </p>
+        <button id="threads-toggle" type="button" class="chip" hidden></button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="294" viewBox="0 0 920 294" role="img" aria-labelledby="title desc">
+<title id="title">France including overseas areas, share of requested traffic allocated</title>
+<desc id="desc">With neighbouring demand, 5.8 percent. France alone, 44.7 percent. In both runs 2,429 areas had an eligible satellite.</desc>
+<rect width="920" height="294" fill="#0d1928" rx="16"/>
+<g font-family="system-ui,sans-serif" fill="#f4f1e9">
+<text x="34" y="41" fill="#8adfd4" font-size="15" font-weight="600" letter-spacing="2">FRANCE INCLUDING OVERSEAS AREAS</text>
+<text x="886" y="41" text-anchor="end" font-size="15" fill="#b4c5d6">23 DEC 2026  ·  20:53 UTC</text>
+<text x="34" y="88" font-size="28" font-weight="600">How much requested traffic did the model carry?</text>
+<g font-size="19">
+<text x="34" y="148">With neighbours</text><text x="34" y="204">France alone</text>
+<path stroke="#25394c" stroke-width="20" d="M240 141h540M240 197h540"/>
+<path stroke="#ffc783" stroke-width="20" d="M240 141h31.325"/>
+<path stroke="#70d6c3" stroke-width="20" d="M240 197h241.12"/>
+</g>
+<g font-family="monospace" text-anchor="end" font-size="26"><text x="886" y="149" fill="#ffc783">5.8%</text><text x="886" y="205" fill="#70d6c3">44.7%</text></g>
+<path d="M34 231h852" stroke="#33485b"/>
+<text x="34" y="266" fill="#c1d0df" font-size="17">Both runs  ·  2,429 eligible areas  ·  2.63 Tbps requested  ·  Largest requests first</text>
+</g></svg>

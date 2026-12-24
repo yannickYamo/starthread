@@ -1,0 +1,60 @@
+name: fleet
+on:
+  schedule:
+    - cron: '17 */2 * * *' # every 2 h, off the top of the hour (CelesTrak updates every 2 h)
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: fleet
+  cancel-in-progress: false
+jobs:
+  release:
+    if: vars.STARTHREAD_PUBLISH == 'true' && github.ref_name == github.event.repository.default_branch && github.ref_type == 'branch'
+    permissions: { contents: write }
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HUSKY: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v7
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: Fetch GP then SupGP, once each, stop on non-200
+        working-directory: pipeline
+        run: |
+          uv run --locked python -m starthread_pipeline.fetch_gp --out ../raw
+          test -s ../raw/gp.json && test -s ../raw/supgp.json
+      - name: Merge, validate (fail closed), pack
+        working-directory: pipeline
+        run: uv run --locked python -m starthread_pipeline.build_fleet ../raw ../public/data
+      - name: Build the app against exactly this data
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/
+        run: npm ci && npm run check
+      - name: Manifest (checksums, merge counts, commit)
+        working-directory: pipeline
+        run: uv run --locked python -m starthread_pipeline.manifest ../dist > ../dist/data/manifest.json && cat ../dist/data/manifest.json
+      - name: Commit data (also the 60-day keep-alive)
+        run: |
+          git config user.name fleet-bot && git config user.email fleet-bot@users.noreply.github.com
+          git add public/data/fleet.bin public/data/meta.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "data: $(date -u +%FT%TZ)"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  deploy:
+    needs: release
+    permissions: { pages: write, id-token: write }
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

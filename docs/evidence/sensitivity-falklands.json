@@ -1,0 +1,96 @@
+{
+ "region": "falklands",
+ "slotStartMs": 1792180005000,
+ "assumptionSets": [
+  {
+   "assumptionSet": "gen2-public-2026-10",
+   "visible": 408,
+   "eligible": 54,
+   "feasible": 35,
+   "allocated": 1,
+   "regionServedFraction": 1,
+   "gatewaysUsed": 1
+  },
+  {
+   "assumptionSet": "gen1-puchol-2022",
+   "visible": 408,
+   "eligible": 54,
+   "feasible": 35,
+   "allocated": 1,
+   "regionServedFraction": 1,
+   "gatewaysUsed": 1
+  }
+ ],
+ "extents": [
+  {
+   "label": "no background ring",
+   "cells": 313,
+   "backgroundCells": 0,
+   "allocated": 1,
+   "regionServedFraction": 1
+  },
+  {
+   "label": "as modeled",
+   "cells": 313,
+   "backgroundCells": 68,
+   "allocated": 1,
+   "regionServedFraction": 1
+  }
+ ],
+ "topGateway": "osm-node-10927312949",
+ "interventions": {
+  "lowerMask": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 1,
+     "after": 1,
+     "deltaPp": 0
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 1,
+     "after": 1,
+     "deltaPp": 0
+    }
+   ],
+   "robust": true
+  },
+  "disableTopGateway": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 1,
+     "after": 0,
+     "deltaPp": -100
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 1,
+     "after": 0,
+     "deltaPp": -100
+    }
+   ],
+   "robust": true
+  },
+  "doubleDemand": {
+   "rows": [
+    {
+     "assumptionSet": "gen2-public-2026-10",
+     "before": 1,
+     "after": 1,
+     "deltaPp": 0
+    },
+    {
+     "assumptionSet": "gen1-puchol-2022",
+     "before": 1,
+     "after": 1,
+     "deltaPp": 0
+    }
+   ],
+   "robust": true
+  }
+ },
+ "modelVersion": "63c5eaa",
+ "exportMs": 3005
+}
