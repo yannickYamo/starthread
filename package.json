@@ -41,7 +41,7 @@
     "lint-staged": "^16.4.0",
     "prettier": "^3.9.10",
     "size-limit": "^14.2.0",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "typescript-eslint": "^8.71.2",
     "vite": "^8.4.3",
     "vitest": "^5.0.4"
