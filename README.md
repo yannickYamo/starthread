@@ -12,9 +12,9 @@ StarThread is a browser-based Starlink simulator. Pick a location to see which s
 
 ## One experiment you can repeat
 
-In this France replay **including overseas areas**, **all 2,429 populated areas** had an eligible satellite. With neighbouring areas competing, the scheduler met demand in full in 86 areas, partly in 19 and allocated nothing to 2,324. Those first 105 areas accounted for **152.3 Gbps of 2.63 Tbps** requested.
+In our simulation of France and its overseas territories, **all 2,429 populated areas** had an eligible satellite. Once neighbouring areas competed for bandwidth, the scheduler met all demand in 86 areas, some demand in 19 and none in 2,324. In total, the network carried **152.3 Gbps of the 2.63 Tbps requested**.
 
-**All 86 fully satisfied areas were overseas.** On the mainland, 18 of 2,281 received partial allocations and none received a full allocation. Corsica had 34 areas with no allocation. The other 114 areas were overseas, with 86 full and one partial. The split uses cell centres after solving. The [replay output](docs/evidence/france-2026-12-23.json) records the traffic totals for each group.
+**All 86 areas where the network met demand in full were overseas.** On the mainland, 18 of 2,281 received partial allocations and none received a full allocation. Corsica had 34 areas with no allocation. The other 114 areas were overseas, with 86 full and one partial. The split uses cell centres after solving. The [replay output](docs/evidence/france-2026-12-23.json) records the traffic totals for each group.
 
 The 5.8% is a share of traffic. It cannot tell you the percentage of French homes that can order service. The comparison changes both competing demand and the satellite and relay graph. It shows how sensitive a country estimate is to the boundary we draw.
 
