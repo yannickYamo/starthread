@@ -38,7 +38,7 @@
     "eslint-config-prettier": "^10.1.8",
     "fast-check": "^4.10.2",
     "husky": "^9.1.7",
-    "lint-staged": "^16.4.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.9.10",
     "size-limit": "^14.2.0",
     "typescript": "^5.9.3",
