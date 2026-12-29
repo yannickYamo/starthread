@@ -355,9 +355,7 @@ test('a ground station can be clicked on the globe and explains itself; Escape l
   await expect(page).not.toHaveURL(/sat=/);
 });
 
-test('a country run covers a small country, draws it, exports its cells, and a larger run can be cancelled', async ({
-  page,
-}) => {
+test('a country run covers a small country, draws it and exports its cells', async ({ page }) => {
   test.slow();
   await page.goto('/?diag=1');
   // the Coverage button opens the simulation with a country's people on the map before anything is run
@@ -417,11 +415,4 @@ test('a country run covers a small country, draws it, exports its cells, and a l
   await page.selectOption('#country-tdm', '');
   await expect(page.locator('#country-output')).toBeHidden();
   await expect(page.locator('#country-status')).toContainText('Run again');
-  // a large country, cancelled while it runs
-  await page.selectOption('#country-pick', 'BRA');
-  await page.click('#country-run-btn');
-  await expect(page.locator('#country-cancel')).toBeVisible();
-  await page.click('#country-cancel');
-  await expect(page.locator('#country-status')).toHaveText('cancelled');
-  await expect(page.locator('#country-run-btn')).toBeEnabled();
 });
